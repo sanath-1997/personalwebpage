@@ -41,21 +41,26 @@ export function Portfolio() {
           </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        {/* Masonry Layout for perfectly fitting images */}
+        <div className="columns-1 md:columns-2 gap-8 max-w-5xl mx-auto space-y-8">
           {projects.map((p) => {
             const img = PlaceHolderImages.find(i => i.id === p.id);
             return (
-              <div key={p.id} className="group relative rounded-2xl overflow-hidden glass-card bg-background/40">
-                <div className="relative aspect-[4/5] overflow-hidden flex items-center justify-center p-4">
-                  <Image 
+              <div 
+                key={p.id} 
+                className="break-inside-avoid group relative rounded-2xl overflow-hidden glass-card bg-background/40 mb-8"
+              >
+                <div className="relative overflow-hidden p-3">
+                  <img 
                     src={img?.imageUrl || ''} 
                     alt={p.title}
-                    fill
-                    className="object-contain transition-transform duration-500 group-hover:scale-105"
+                    className="w-full h-auto rounded-xl transition-transform duration-500 group-hover:scale-[1.02]"
                     data-ai-hint={img?.imageHint}
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-background/95 via-background/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8 pointer-events-none">
-                    <h3 className="text-xl font-headline font-bold text-white mb-2">{p.title}</h3>
+                  
+                  {/* Overlay Info */}
+                  <div className="absolute inset-x-3 bottom-3 p-6 bg-gradient-to-t from-background/90 via-background/40 to-transparent rounded-b-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+                    <h3 className="text-xl font-headline font-bold text-white mb-1">{p.title}</h3>
                     <p className="text-sm text-gray-300">{p.desc}</p>
                   </div>
                 </div>
