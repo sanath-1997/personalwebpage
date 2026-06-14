@@ -1,10 +1,11 @@
+
 "use client"
 
 import React from 'react';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Star } from 'lucide-react';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 
 export function Hero() {
   const profileImg = PlaceHolderImages.find(img => img.id === 'profile');

@@ -1,0 +1,53 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "profile",
+      "description": "Main professional profile photo",
+      "imageUrl": "https://picsum.photos/seed/sanath-profile/600/600",
+      "imageHint": "professional man portrait"
+    },
+    {
+      "id": "about",
+      "description": "Casual work-style photo",
+      "imageUrl": "https://picsum.photos/seed/sanath-about/800/600",
+      "imageHint": "man working laptop"
+    },
+    {
+      "id": "portfolio-1",
+      "description": "Football poster design",
+      "imageUrl": "https://picsum.photos/seed/port1/600/800",
+      "imageHint": "football poster"
+    },
+    {
+      "id": "portfolio-2",
+      "description": "YouTube thumbnail design",
+      "imageUrl": "https://picsum.photos/seed/port2/600/400",
+      "imageHint": "youtube thumbnail"
+    },
+    {
+      "id": "portfolio-3",
+      "description": "Social media poster design",
+      "imageUrl": "https://picsum.photos/seed/port3/600/600",
+      "imageHint": "social media design"
+    },
+    {
+      "id": "portfolio-4",
+      "description": "Canva design showcase",
+      "imageUrl": "https://picsum.photos/seed/port4/600/800",
+      "imageHint": "graphic design"
+    },
+    {
+      "id": "portfolio-5",
+      "description": "Landing page screenshot",
+      "imageUrl": "https://picsum.photos/seed/port5/600/1200",
+      "imageHint": "website landing page"
+    },
+    {
+      "id": "portfolio-6",
+      "description": "Before/after edit",
+      "imageUrl": "https://picsum.photos/seed/port6/800/600",
+      "imageHint": "photo editing"
+    }
+  ]
+}

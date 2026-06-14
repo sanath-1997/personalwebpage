@@ -1,8 +1,9 @@
+
 "use client"
 
 import React from 'react';
 import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 
 export function AboutMe() {
   const aboutImg = PlaceHolderImages.find(img => img.id === 'about');

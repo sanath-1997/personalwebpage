@@ -3,7 +3,7 @@
 
 import React from 'react';
 import Image from 'next/image';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
+import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 
 const projects = [
   {
@@ -64,7 +64,6 @@ export function Portfolio() {
             return (
               <div key={p.id} className="group relative rounded-2xl overflow-hidden glass-card hover-spring">
                 <div className="relative aspect-[4/5] overflow-hidden">
-                  {/* Replace this with your portfolio image */}
                   <Image 
                     src={img?.imageUrl || ''} 
                     alt={p.title}
