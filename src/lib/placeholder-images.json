@@ -3,14 +3,14 @@
     {
       "id": "profile",
       "description": "Main professional profile photo",
-      "imageUrl": "https://i.postimg.cc/cC5RNhcz/Banner-pic-website.avif",
+      "imageUrl": "https://i.postimg.cc/T1HVX09x/New-Profile-Pic.png",
       "imageHint": "professional man portrait"
     },
     {
       "id": "about",
       "description": "Casual work-style photo",
-      "imageUrl": "https://picsum.photos/seed/sanath-about/800/600",
-      "imageHint": "man working laptop"
+      "imageUrl": "https://i.postimg.cc/cC5RNhcz/Banner-pic-website.avif",
+      "imageHint": "creative workspace banner"
     },
     {
       "id": "portfolio-1",
