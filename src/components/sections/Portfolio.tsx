@@ -45,13 +45,13 @@ export function Portfolio() {
           {projects.map((p) => {
             const img = PlaceHolderImages.find(i => i.id === p.id);
             return (
-              <div key={p.id} className="group relative rounded-2xl overflow-hidden glass-card hover-spring">
+              <div key={p.id} className="group relative rounded-2xl overflow-hidden glass-card">
                 <div className="relative aspect-[4/5] overflow-hidden">
                   <Image 
                     src={img?.imageUrl || ''} 
                     alt={p.title}
                     fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-110"
+                    className="object-cover transition-transform duration-500"
                     data-ai-hint={img?.imageHint}
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-background/90 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-8">
