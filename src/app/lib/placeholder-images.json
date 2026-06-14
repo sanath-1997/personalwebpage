@@ -27,15 +27,15 @@
     },
     {
       "id": "portfolio-3",
-      "description": "Retro style graphic poster - Variant",
-      "imageUrl": "https://i.postimg.cc/XYyYLLBC/Fifa-Poster.png",
-      "imageHint": "graphic design"
+      "description": "A Clean Thumbnail",
+      "imageUrl": "https://i.postimg.cc/y8S8jj3Y/Youtube-Thumbnail.png",
+      "imageHint": "clean thumbnail"
     },
     {
       "id": "portfolio-4",
-      "description": "Retro style graphic poster - Additional",
-      "imageUrl": "https://i.postimg.cc/XYyYLLBC/Fifa-Poster.png",
-      "imageHint": "poster design"
+      "description": "Retro Graphic Poster",
+      "imageUrl": "https://i.postimg.cc/K8g8ff3g/Graphic-Poster.png",
+      "imageHint": "graphic poster"
     }
   ]
 }

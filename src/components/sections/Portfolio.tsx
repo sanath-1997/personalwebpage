@@ -18,13 +18,13 @@ const projects = [
   },
   {
     id: 'portfolio-3',
-    title: 'Retro style Graphic Poster',
-    desc: 'I have thing for Retro Style Posters'
+    title: 'A Clean Thumbnail',
+    desc: 'Its good to see clean youtube thumbnails with minimal detail'
   },
   {
     id: 'portfolio-4',
-    title: 'Retro style Graphic Poster',
-    desc: 'I have thing for Retro Style Posters'
+    title: 'Retro Graphic Poster',
+    desc: 'Another Retro looking feel good poster'
   }
 ];
 
