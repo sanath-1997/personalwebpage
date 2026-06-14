@@ -4,7 +4,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Sanath Portfolio Pro | Creative Designer & Web Developer',
-  description: 'Personal portfolio of Sanath K S - Helping creators and small businesses build a better online presence through premium design and AI tools.',
+  description: 'Personal portfolio of Sanath K S - Helping creators and small businesses build a better online presence through premium design and professional creative services.',
 };
 
 export default function RootLayout({

@@ -14,7 +14,6 @@ export function AboutMe() {
         <div className="relative group">
           <div className="absolute inset-0 bg-primary/20 blur-3xl rounded-full opacity-0 group-hover:opacity-100 transition-opacity" />
           <div className="relative z-10 rounded-2xl overflow-hidden aspect-[4/3] border border-border shadow-2xl">
-            {/* Replace this with your about me photo (working or casual) */}
             <Image 
               src={aboutImg?.imageUrl || ''} 
               alt="Sanath K S Working"
@@ -35,7 +34,7 @@ export function AboutMe() {
               I believe that every creator and small business deserves a premium online presence without the complexity. Whether it's a high-converting landing page, an eye-catching YouTube thumbnail, or a professional social media strategy, I help you bridge the gap between your vision and your audience.
             </p>
             <p>
-              When I'm not designing, you'll find me exploring the latest AI tools, refining my Canva posters, or experimenting with basic video editing to keep my creative edge sharp.
+              When I'm not designing, you'll find me exploring the latest design trends, refining my Canva posters, or experimenting with video editing to keep my creative edge sharp.
             </p>
           </div>
           

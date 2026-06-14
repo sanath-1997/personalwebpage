@@ -8,9 +8,10 @@ import {
   Youtube, 
   Share2, 
   Video, 
-  Cpu, 
-  Layout 
+  Layout,
+  Image as ImageIcon
 } from 'lucide-react';
+import { cn } from '@/lib/utils';
 
 const services = [
   {
@@ -38,15 +39,15 @@ const services = [
     color: 'text-pink-400'
   },
   {
-    title: 'Basic Video Editing',
+    title: 'Video Editing',
     desc: 'Clean edits for Reels, Shorts, and professional presentations.',
     icon: Video,
     color: 'text-emerald-400'
   },
   {
-    title: 'AI Poster Design',
-    desc: 'Prompt-based creative designs using cutting-edge AI tools.',
-    icon: Cpu,
+    title: 'Brand Identity',
+    desc: 'Crafting unique visual identities that make your brand memorable.',
+    icon: ImageIcon,
     color: 'text-yellow-400'
   },
   {
@@ -88,5 +89,3 @@ export function Services() {
     </section>
   );
 }
-
-import { cn } from '@/lib/utils';

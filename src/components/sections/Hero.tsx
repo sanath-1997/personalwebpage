@@ -4,7 +4,7 @@
 import React from 'react';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { ArrowRight, Sparkles } from 'lucide-react';
+import { ArrowRight, Star } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 
 export function Hero() {
@@ -15,14 +15,14 @@ export function Hero() {
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div className="relative z-10 space-y-6">
           <div className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium">
-            <Sparkles className="w-4 h-4" />
-            <span>Creative Designer & AI Enthusiast</span>
+            <Star className="w-4 h-4" />
+            <span>Creative Designer & Web Developer</span>
           </div>
           <h1 className="text-5xl md:text-7xl font-headline font-bold leading-tight">
             I'm <span className="text-primary">Sanath K S</span>, helping businesses stand out online.
           </h1>
           <p className="text-lg text-muted-foreground max-w-lg">
-            From Kerala to the world. Specializing in Canva design, landing pages, and AI-powered creative solutions for modern creators and small businesses.
+            From Kerala to the world. Specializing in Canva design, landing pages, and professional creative solutions for modern creators and small businesses.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 pt-4">
             <Button size="lg" className="rounded-full px-8 glow-primary hover-spring" asChild>
@@ -41,7 +41,6 @@ export function Hero() {
             <div className="absolute -bottom-10 -left-10 w-full h-full bg-accent/20 blur-[100px] rounded-full" />
             
             <div className="relative z-10 w-full h-full rounded-2xl overflow-hidden border-4 border-white/10 glow-primary rotate-3 hover:rotate-0 transition-transform duration-500">
-              {/* Replace this with your main profile photo */}
               <Image 
                 src={profileImg?.imageUrl || ''} 
                 alt="Sanath K S Profile"
