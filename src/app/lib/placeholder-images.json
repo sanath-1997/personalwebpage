@@ -15,39 +15,27 @@
     },
     {
       "id": "portfolio-1",
-      "description": "Football poster design",
-      "imageUrl": "https://picsum.photos/seed/port1/600/800",
-      "imageHint": "football poster"
+      "description": "Clean minimalist landing page",
+      "imageUrl": "https://i.postimg.cc/ht7tssQh/Landinge-Page.png",
+      "imageHint": "website design"
     },
     {
       "id": "portfolio-2",
-      "description": "YouTube thumbnail design",
-      "imageUrl": "https://picsum.photos/seed/port2/600/400",
-      "imageHint": "youtube thumbnail"
+      "description": "Retro style graphic poster - Fifa",
+      "imageUrl": "https://i.postimg.cc/XYyYLLBC/Fifa-Poster.png",
+      "imageHint": "retro poster"
     },
     {
       "id": "portfolio-3",
-      "description": "Social media poster design",
-      "imageUrl": "https://picsum.photos/seed/port3/600/600",
-      "imageHint": "social media design"
-    },
-    {
-      "id": "portfolio-4",
-      "description": "Canva design showcase",
-      "imageUrl": "https://picsum.photos/seed/port4/600/800",
+      "description": "Retro style graphic poster - Variant",
+      "imageUrl": "https://i.postimg.cc/XYyYLLBC/Fifa-Poster.png",
       "imageHint": "graphic design"
     },
     {
-      "id": "portfolio-5",
-      "description": "Landing page screenshot",
-      "imageUrl": "https://picsum.photos/seed/port5/600/1200",
-      "imageHint": "website landing page"
-    },
-    {
-      "id": "portfolio-6",
-      "description": "Before/after edit",
-      "imageUrl": "https://picsum.photos/seed/port6/800/600",
-      "imageHint": "photo editing"
+      "id": "portfolio-4",
+      "description": "Retro style graphic poster - Additional",
+      "imageUrl": "https://i.postimg.cc/XYyYLLBC/Fifa-Poster.png",
+      "imageHint": "poster design"
     }
   ]
 }

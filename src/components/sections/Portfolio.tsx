@@ -8,33 +8,23 @@ import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 const projects = [
   {
     id: 'portfolio-1',
-    title: 'Football Poster Designs',
-    desc: 'Dynamic sports graphics for local clubs and events.'
+    title: 'A Clean minimalist Landing Page',
+    desc: 'A landinge page that gives a high quality feel'
   },
   {
     id: 'portfolio-2',
-    title: 'YouTube Thumbnail Suite',
-    desc: 'Attention-grabbing thumbnails for tech and lifestyle creators.'
+    title: 'Retro style Graphic Poster',
+    desc: 'I have thing for Retro Style Posters'
   },
   {
     id: 'portfolio-3',
-    title: 'Social Media Strategy',
-    desc: 'Complete visual identity for a growing Instagram brand.'
+    title: 'Retro style Graphic Poster',
+    desc: 'I have thing for Retro Style Posters'
   },
   {
     id: 'portfolio-4',
-    title: 'Canva Design Mastery',
-    desc: 'Premium templates and posters crafted entirely in Canva.'
-  },
-  {
-    id: 'portfolio-5',
-    title: 'Landing Page Showcase',
-    desc: 'Minimalist and high-performance landing pages.'
-  },
-  {
-    id: 'portfolio-6',
-    title: 'Before & After Edits',
-    desc: 'Professional photo manipulation and color grading.'
+    title: 'Retro style Graphic Poster',
+    desc: 'I have thing for Retro Style Posters'
   }
 ];
 
@@ -49,16 +39,9 @@ export function Portfolio() {
               A curated collection of my best work across various design disciplines.
             </p>
           </div>
-          <div className="flex space-x-2">
-            {['All', 'Canva', 'Web', 'Social'].map(cat => (
-              <button key={cat} className="px-4 py-2 rounded-full border border-border text-sm hover:bg-primary hover:text-primary-foreground transition-all">
-                {cat}
-              </button>
-            ))}
-          </div>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-5xl mx-auto">
           {projects.map((p) => {
             const img = PlaceHolderImages.find(i => i.id === p.id);
             return (
