@@ -4,7 +4,7 @@
     {
       "id": "profile",
       "description": "Main professional profile photo",
-      "imageUrl": "https://picsum.photos/seed/sanath-profile/600/600",
+      "imageUrl": "https://images.unsplash.com/photo-1519085115858-3af1d55ec30f?auto=format&fit=crop&q=80&w=600&h=600",
       "imageHint": "professional man portrait"
     },
     {
