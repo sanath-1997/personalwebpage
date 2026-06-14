@@ -15,13 +15,13 @@
     },
     {
       "id": "portfolio-1",
-      "description": "Clean minimalist landing page",
+      "description": "A Clean minimalist Landing Page",
       "imageUrl": "https://i.postimg.cc/ht7tssQh/Landinge-Page.png",
       "imageHint": "website design"
     },
     {
       "id": "portfolio-2",
-      "description": "Retro style graphic poster - Fifa",
+      "description": "Retro style Graphic Poster - Fifa",
       "imageUrl": "https://i.postimg.cc/vB9QLZ4K/Fifa-Poster.png",
       "imageHint": "retro poster"
     },
@@ -36,6 +36,36 @@
       "description": "Retro Graphic Poster",
       "imageUrl": "https://i.postimg.cc/0QgvQ1t1/Graphic-Poster.png",
       "imageHint": "graphic poster"
+    },
+    {
+      "id": "journey-2020",
+      "description": "Graduation or academic milestone",
+      "imageUrl": "https://picsum.photos/seed/grad/600/400",
+      "imageHint": "university graduation"
+    },
+    {
+      "id": "journey-2021",
+      "description": "Starting the design journey",
+      "imageUrl": "https://picsum.photos/seed/start/600/400",
+      "imageHint": "designer workspace"
+    },
+    {
+      "id": "journey-2022",
+      "description": "Freelance success",
+      "imageUrl": "https://picsum.photos/seed/work/600/400",
+      "imageHint": "creative work"
+    },
+    {
+      "id": "journey-2023",
+      "description": "Expanding skills",
+      "imageUrl": "https://picsum.photos/seed/web/600/400",
+      "imageHint": "web design"
+    },
+    {
+      "id": "journey-2024",
+      "description": "Modern workflows",
+      "imageUrl": "https://picsum.photos/seed/future/600/400",
+      "imageHint": "artificial intelligence"
     }
   ]
 }
