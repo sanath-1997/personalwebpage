@@ -1,4 +1,3 @@
-
 "use client"
 
 import React from 'react';
@@ -31,7 +30,7 @@ export function AboutMe() {
               Hey there! I'm Sanath, a multi-disciplinary creative based in the beautiful state of Kerala, India. My passion lies at the intersection of design, technology, and marketing.
             </p>
             <p>
-              I believe that every creator and small business deserves a premium online presence without the complexity. Whether it's a high-converting landing page, an eye-catching YouTube thumbnail, or a professional social media strategy, I help you bridge the gap between your vision and your audience.
+              I believe that every creator and small business deserves a premium online presence without the complexity. Whether it's a high-converting landing page, an eye-catching Graphic Posters, or a professional social media strategy, I help you bridge the gap between your vision and your audience.
             </p>
             <p>
               When I'm not designing, you'll find me exploring the latest design trends, refining my Canva posters, or experimenting with video editing to keep my creative edge sharp.

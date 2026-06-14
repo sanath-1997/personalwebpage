@@ -1,4 +1,3 @@
-
 "use client"
 
 import React, { useState, useEffect } from 'react';
@@ -7,11 +6,11 @@ import { Menu, X } from 'lucide-react';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
-  { name: 'About', href: '#about' },
-  { name: 'Services', href: '#services' },
-  { name: 'Portfolio', href: '#portfolio' },
-  { name: 'Journey', href: '#journey' },
-  { name: 'Contact', href: '#contact' },
+  { name: 'About Me', href: '#about' },
+  { name: 'What I do !', href: '#services' },
+  { name: 'My Work', href: '#portfolio' },
+  { name: 'My Journey', href: '#journey' },
+  { name: 'Contact Me', href: '#contact' },
 ];
 
 export function Navigation() {

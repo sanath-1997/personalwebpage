@@ -1,4 +1,3 @@
-
 "use client"
 
 import React from 'react';
@@ -8,7 +7,7 @@ const skills = [
   { name: 'Web Design', level: 85 },
   { name: 'UI/UX Design', level: 82 },
   { name: 'Poster Creation', level: 92 },
-  { name: 'Landing Pages', level: 80 },
+  { name: 'Personal Webpages', level: 80 },
   { name: 'Social Media Design', level: 88 },
   { name: 'Video Editing', level: 75 }
 ];
@@ -23,7 +22,7 @@ export function Skills() {
             A specialized set of skills built around efficiency, aesthetics, and modern digital trends. I constantly update my workflow with the latest tools to deliver premium results.
           </p>
           <div className="grid grid-cols-2 gap-4">
-            {['Photoshop', 'Canva Pro', 'Figma', 'Wordpress', 'Premiere Pro', 'Next.js'].map(tool => (
+            {['Canva Pro', 'Firebase Studio', 'Google AI Studio', 'Next.js', 'Adobe Express', 'Filmora'].map(tool => (
               <div key={tool} className="flex items-center space-x-2 text-foreground/80">
                 <div className="w-1.5 h-1.5 rounded-full bg-primary" />
                 <span className="font-medium">{tool}</span>

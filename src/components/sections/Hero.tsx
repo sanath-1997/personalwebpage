@@ -1,4 +1,3 @@
-
 "use client"
 
 import React from 'react';
@@ -19,7 +18,7 @@ export function Hero() {
             <span>Creative Designer & Web Developer</span>
           </div>
           <h1 className="text-5xl md:text-7xl font-headline font-bold leading-tight">
-            I'm <span className="text-primary">Sanath K S</span>, helping businesses stand out online.
+            I'm <span className="text-primary">Sanath K S</span>, and I will help you and your business stand out online.
           </h1>
           <p className="text-lg text-muted-foreground max-w-lg">
             From Kerala to the world. Specializing in Canva design, landing pages, and professional creative solutions for modern creators and small businesses.

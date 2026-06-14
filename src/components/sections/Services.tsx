@@ -1,4 +1,3 @@
-
 "use client"
 
 import React from 'react';
@@ -8,15 +7,14 @@ import {
   Youtube, 
   Share2, 
   Video, 
-  Layout,
   Image as ImageIcon
 } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const services = [
   {
-    title: 'Website Design',
-    desc: 'Modern, responsive websites tailored to your brand identity.',
+    title: 'Personal Webpage',
+    desc: 'Modern, responsive webpage tailored to your unique identity.',
     icon: Globe,
     color: 'text-blue-400'
   },
@@ -49,12 +47,6 @@ const services = [
     desc: 'Crafting unique visual identities that make your brand memorable.',
     icon: ImageIcon,
     color: 'text-yellow-400'
-  },
-  {
-    title: 'Landing Pages',
-    desc: 'High-converting single-page sites built for conversion.',
-    icon: Layout,
-    color: 'text-sky-400'
   }
 ];
 

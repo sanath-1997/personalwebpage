@@ -1,10 +1,16 @@
-
 "use client"
 
 import React from 'react';
-import { Calendar, Award, Rocket, Palette } from 'lucide-react';
+import { Calendar, Award, Rocket, Palette, GraduationCap } from 'lucide-react';
+import { cn } from '@/lib/utils';
 
 const milestones = [
+  {
+    year: '2020',
+    title: 'Academic Journey',
+    desc: 'Finished College with absolute nonsense.',
+    icon: GraduationCap
+  },
   {
     year: '2021',
     title: 'The Beginning',
@@ -13,8 +19,8 @@ const milestones = [
   },
   {
     year: '2022',
-    title: 'First Freelance Client',
-    desc: 'Delivered a series of football posters for a local sports club.',
+    title: 'First Freelance Success',
+    desc: 'Delivered a series of Graphic Posters for a small Automation Company.',
     icon: Award
   },
   {
@@ -25,8 +31,8 @@ const milestones = [
   },
   {
     year: '2024',
-    title: 'AI Integration',
-    desc: 'Mastered AI tools to streamline creative workflows and content generation.',
+    title: 'Modern Workflows',
+    desc: 'Mastered premium tools to streamline creative workflows and content generation.',
     icon: Calendar
   }
 ];
@@ -71,5 +77,3 @@ export function Journey() {
     </section>
   );
 }
-
-import { cn } from '@/lib/utils';
