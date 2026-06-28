@@ -4,7 +4,6 @@
 import React, { useState, useEffect } from 'react';
 import { cn } from '@/lib/utils';
 import { Menu, X, Sparkles } from 'lucide-react';
-import { Button } from '@/components/ui/button';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
@@ -41,22 +40,21 @@ export function Navigation() {
         </a>
 
         {/* Desktop Links */}
-        <div className="hidden lg:flex items-center space-x-6">
+        <div className="hidden lg:flex items-center space-x-8">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-[10px] font-black uppercase tracking-widest text-black/70 hover:text-primary transition-colors"
+              className={cn(
+                "text-[10px] font-black uppercase tracking-widest transition-colors",
+                link.name === 'Contact Me' 
+                  ? "text-primary hover:opacity-80" 
+                  : "text-black/70 hover:text-primary"
+              )}
             >
               {link.name}
             </a>
           ))}
-          <Button 
-            asChild
-            className="rounded-full bg-black text-white hover:bg-primary font-bold text-[10px] uppercase tracking-widest transition-all px-6 h-9"
-          >
-            <a href="mailto:sanathselvakumaran@gmail.com">Hire Me</a>
-          </Button>
         </div>
 
         {/* Mobile Toggle */}
@@ -75,18 +73,17 @@ export function Navigation() {
             <a
               key={link.name}
               href={link.href}
-              className="text-xs font-bold uppercase tracking-widest text-black hover:text-primary transition-colors"
+              className={cn(
+                "text-xs font-bold uppercase tracking-widest transition-colors",
+                link.name === 'Contact Me' 
+                  ? "text-primary hover:opacity-80" 
+                  : "text-black hover:text-primary"
+              )}
               onClick={() => setMobileMenuOpen(false)}
             >
               {link.name}
             </a>
           ))}
-          <Button 
-            asChild
-            className="w-full rounded-full bg-primary text-white"
-          >
-            <a href="mailto:sanathselvakumaran@gmail.com">Contact Me</a>
-          </Button>
         </div>
       )}
     </nav>
