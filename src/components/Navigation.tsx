@@ -51,7 +51,7 @@ export function Navigation() {
             asChild
             className="rounded-full bg-black text-white hover:bg-primary font-bold text-xs uppercase tracking-widest transition-all px-8 h-10"
           >
-            <a href="mailto:sanathselvakumaran@gmail.com">Contact_Me</a>
+            <a href="mailto:sanathselvakumaran@gmail.com">Contact Me</a>
           </Button>
         </div>
 
@@ -81,7 +81,7 @@ export function Navigation() {
             asChild
             className="w-full rounded-full bg-primary text-white"
           >
-            <a href="mailto:sanathselvakumaran@gmail.com">Contact_Me</a>
+            <a href="mailto:sanathselvakumaran@gmail.com">Contact Me</a>
           </Button>
         </div>
       )}

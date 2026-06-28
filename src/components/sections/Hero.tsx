@@ -33,7 +33,7 @@ export function Hero() {
             About Me
           </h2>
           <p className="text-xl md:text-2xl text-black font-bold leading-relaxed tracking-tight border-l-8 border-primary pl-8 text-left uppercase">
-            I Enjoy Building Modern Websites, Designing High-Quality Posters, And Creating Simple Technical Solutions Like Data Extraction, Mini CRM Systems, And Custom Business Tools.
+            I Enjoy Building Modern Websites, Designing High Quality Posters, And Creating Simple Technical Solutions Like Data Extraction, Mini CRM Systems, And Custom Business Tools.
           </p>
         </div>
       </div>

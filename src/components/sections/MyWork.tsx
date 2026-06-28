@@ -61,17 +61,16 @@ export function MyWork() {
               <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
                 High Quality Posters
               </h3>
-              <div className="relative flex-1 bg-white border-2 border-black p-4 shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] aspect-video">
+              <div className="relative flex-1 bg-white border-2 border-black p-4 shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] aspect-[4/5] md:aspect-square lg:aspect-video">
                 <Carousel className="w-full h-full">
                   <CarouselContent className="h-full">
                     {posters.map((poster, index) => (
-                      <CarouselItem key={index} className="h-full">
-                        <div className="relative w-full h-full overflow-hidden bg-white">
-                          <Image 
+                      <CarouselItem key={index} className="h-full flex items-center justify-center">
+                        <div className="relative w-full h-full flex items-center justify-center bg-white">
+                          <img 
                             src={poster.imageUrl} 
                             alt={`Poster ${index + 1}`}
-                            fill
-                            className="object-contain"
+                            className="max-w-full max-h-full object-contain"
                           />
                         </div>
                       </CarouselItem>
