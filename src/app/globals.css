@@ -16,7 +16,7 @@
     --secondary-foreground: 0 0% 0%;
     --muted: 0 0% 96%;
     --muted-foreground: 0 0% 40%;
-    --accent: 0 0% 0%;
+    --accent: 0 84% 50%;
     --accent-foreground: 210 40% 98%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
@@ -42,46 +42,30 @@
 
 .bg-excel-grid {
   background-image: 
-    linear-gradient(to right, rgba(239, 68, 68, 0.05) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(239, 68, 68, 0.05) 1px, transparent 1px);
-  background-size: 40px 40px;
+    linear-gradient(to right, rgba(239, 68, 68, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(239, 68, 68, 0.08) 1px, transparent 1px);
+  background-size: 50px 50px;
 }
 
 .bg-dots-red {
-  background-image: radial-gradient(rgba(239, 68, 68, 0.1) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(239, 68, 68, 0.15) 1px, transparent 1px);
   background-size: 20px 20px;
 }
 
 .glow-red {
-  box-shadow: 0 0 20px rgba(239, 68, 68, 0.3);
-}
-
-.glass-card {
-  @apply bg-white/80 backdrop-blur-md border border-black/5 shadow-xl transition-all duration-300;
-}
-
-@keyframes float-drifting {
-  0% { transform: translateY(0px) rotate(0deg); }
-  50% { transform: translateY(-20px) rotate(5deg); }
-  100% { transform: translateY(0px) rotate(0deg); }
-}
-
-.animate-drifting {
-  animation: float-drifting 6s ease-in-out infinite;
-}
-
-@keyframes pulse-red {
-  0%, 100% { opacity: 0.3; filter: blur(40px); }
-  50% { opacity: 0.6; filter: blur(60px); }
-}
-
-.bg-gradient-mesh-red {
-  background: radial-gradient(at 0% 0%, rgba(239, 68, 68, 0.1) 0, transparent 50%),
-              radial-gradient(at 100% 0%, rgba(0, 0, 0, 0.05) 0, transparent 50%),
-              radial-gradient(at 100% 100%, rgba(239, 68, 68, 0.05) 0, transparent 50%),
-              radial-gradient(at 0% 100%, rgba(0, 0, 0, 0.05) 0, transparent 50%);
+  box-shadow: 0 0 30px rgba(239, 68, 68, 0.2);
 }
 
 .geometric-shape {
-  @apply absolute border border-primary/10 pointer-events-none;
+  @apply absolute border-2 border-primary/20 pointer-events-none transition-transform duration-75 ease-out;
+  z-index: 0;
+}
+
+@keyframes float-slow {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(10px, -20px); }
+}
+
+.animate-float {
+  animation: float-slow 10s ease-in-out infinite;
 }
