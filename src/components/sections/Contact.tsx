@@ -13,7 +13,7 @@ import { cn } from '@/lib/utils';
 
 export function Contact() {
   return (
-    <section id="contact" className="py-32 bg-white relative overflow-hidden border-t-4 border-black">
+    <section id="contact" className="py-32 bg-background relative overflow-hidden border-t-4 border-black">
       {/* Scroll Background Layers */}
       <div className="absolute top-0 right-0 w-[600px] h-[600px] bg-primary/5 rounded-full blur-[120px]" />
       

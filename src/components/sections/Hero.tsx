@@ -19,7 +19,7 @@ export function Hero() {
   }, []);
 
   return (
-    <section id="home" className="relative pt-48 pb-32 overflow-hidden bg-white">
+    <section id="home" className="relative pt-48 pb-32 overflow-hidden bg-background">
       {/* Background Layer: Excel Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-60" />
       

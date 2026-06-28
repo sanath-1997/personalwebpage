@@ -12,20 +12,20 @@ import { Toaster } from '@/components/ui/toaster';
 
 export default function Home() {
   return (
-    <main className="relative min-h-screen bg-white bg-excel-grid">
+    <main className="relative min-h-screen bg-background bg-excel-grid">
       <Navigation />
       <Hero />
-      <div className="relative border-y border-black/5 bg-dots">
+      <div className="relative border-y border-black/5">
         <AboutMe />
       </div>
       <Services />
       <Portfolio />
-      <div className="border-y border-black bg-white">
+      <div className="border-y border-black">
         <Skills />
       </div>
       <Journey />
       <WhyWorkWithMe />
-      <div className="bg-dots py-1">
+      <div className="py-1">
         <Testimonials />
       </div>
       <Contact />

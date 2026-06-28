@@ -13,7 +13,7 @@ const skills = [
 
 export function Skills() {
   return (
-    <section className="py-32 bg-white relative overflow-hidden border-y-2 border-black">
+    <section className="py-32 bg-background relative overflow-hidden border-y-2 border-black">
       <div className="absolute inset-0 bg-dots-red opacity-20" />
       
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative z-10">
@@ -29,7 +29,7 @@ export function Skills() {
           </p>
           <div className="grid grid-cols-2 gap-4">
             {['Canva Pro', 'Next.js 15', 'Google AI', 'Tailwind', 'Figma', 'Node.js'].map(tool => (
-              <div key={tool} className="flex items-center space-x-4 p-5 border-2 border-black hover:bg-primary hover:text-white transition-all duration-300">
+              <div key={tool} className="flex items-center space-x-4 p-5 border-2 border-black hover:bg-primary hover:text-white transition-all duration-300 bg-white">
                 <div className="w-2 h-2 rounded-full bg-primary group-hover:bg-white animate-pulse" />
                 <span className="text-xs font-black uppercase tracking-widest">{tool}</span>
               </div>

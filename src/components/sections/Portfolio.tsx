@@ -28,7 +28,7 @@ const projects = [
 
 export function Portfolio() {
   return (
-    <section id="portfolio" className="py-32 bg-white relative overflow-hidden">
+    <section id="portfolio" className="py-32 bg-background relative overflow-hidden">
       <div className="absolute inset-0 bg-excel-grid opacity-20" />
       
       <div className="max-w-7xl mx-auto px-6 relative z-10">

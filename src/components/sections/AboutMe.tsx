@@ -17,7 +17,7 @@ export function AboutMe() {
   }, []);
 
   return (
-    <section id="about" className="py-40 relative overflow-hidden bg-white border-y-4 border-black/5">
+    <section id="about" className="py-40 relative overflow-hidden bg-background border-y-4 border-black/5">
       {/* Background Excel Grid Integration */}
       <div className="absolute inset-0 bg-excel-grid opacity-40 pointer-events-none" />
 

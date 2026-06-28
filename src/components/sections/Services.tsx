@@ -23,7 +23,7 @@ const services = [
 
 export function Services() {
   return (
-    <section id="services" className="py-32 relative bg-white overflow-hidden">
+    <section id="services" className="py-32 relative bg-background overflow-hidden">
       <div className="absolute inset-0 bg-dots-red opacity-30" />
       
       <div className="max-w-7xl mx-auto px-6 relative z-10">
