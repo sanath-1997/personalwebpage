@@ -21,7 +21,7 @@ export function MyWork() {
   const posters = PlaceHolderImages.filter(img => img.id.startsWith('poster-'));
 
   const [autoplayPlugin] = useState(() => 
-    Autoplay({ delay: 500, stopOnInteraction: false })
+    Autoplay({ delay: 2000, stopOnInteraction: false })
   );
 
   return (
@@ -61,7 +61,7 @@ export function MyWork() {
           {/* Strict 2x2 Grid for Remaining Projects */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24 w-full max-w-6xl">
             
-            {/* Project 2: High Quality Posters (Auto-swipe 0.5s) */}
+            {/* Project 2: High Quality Posters (Auto-swipe 2s) */}
             <div className="space-y-6 flex flex-col h-full">
               <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
                 High Quality Posters
