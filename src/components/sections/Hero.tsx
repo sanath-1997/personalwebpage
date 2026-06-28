@@ -45,7 +45,7 @@ export function Hero() {
       </div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10 flex flex-col items-center text-center">
-        <div className="space-y-8 mb-16 max-w-4xl">
+        <div className="space-y-8 mb-12 max-w-4xl">
           <div className="inline-flex items-center space-x-3 px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full text-primary text-[10px] font-black uppercase tracking-[0.3em] animate-in fade-in slide-in-from-top-4 duration-700">
             <Sparkles className="w-3 h-3" />
             <span>Architecting Digital Dominance</span>
@@ -59,38 +59,16 @@ export function Hero() {
           <p className="text-xl md:text-2xl text-black/70 max-w-2xl mx-auto font-medium leading-relaxed tracking-tight border-b-4 border-primary pb-6 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200">
             Bridging Industrial Precision With Vibrant Energy. Delivering High-Conversion Digital Systems Globally.
           </p>
-          
-          <div className="flex flex-col sm:flex-row gap-6 pt-6 justify-center animate-in fade-in slide-in-from-bottom-10 duration-1000 delay-300">
-            <Button 
-              asChild
-              size="lg"
-              className="rounded-none bg-primary hover:bg-black text-white h-16 px-10 transition-all duration-500 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1"
-            >
-              <a href="#portfolio" className="flex items-center gap-3 font-black uppercase tracking-[0.2em] text-sm">
-                VIEW DEPLOYMENTS <ArrowRight className="w-4 h-4" />
-              </a>
-            </Button>
-            <Button 
-              asChild
-              variant="outline"
-              size="lg"
-              className="rounded-none border-4 border-black hover:bg-black hover:text-white h-16 px-10 transition-all duration-500 font-black uppercase tracking-[0.2em] text-sm"
-            >
-              <a href="#contact">
-                SYSTEM_INIT
-              </a>
-            </Button>
-          </div>
         </div>
 
-        <div className="relative w-full max-w-4xl">
+        {/* IMAGE PLACED DIRECTLY BELOW TAGLINE - STRICTLY STATIC */}
+        <div className="relative w-full max-w-4xl mb-16 animate-in fade-in zoom-in duration-1000 delay-300">
           {/* Background elements that animate */}
           <div className="absolute inset-0 bg-primary/5 rounded-full blur-[120px] animate-pulse" />
           
           {/* Static background frame */}
           <div className="absolute -inset-4 border-2 border-primary/20" />
           
-          {/* THE MAIN PROFILE IMAGE - STRICTLY STATIC */}
           <div className="relative z-10 w-full aspect-[16/9] border-[12px] border-white bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,0.1)] overflow-hidden">
             <Image 
               src={profileImg?.imageUrl || 'https://i.postimg.cc/nzzrfhT9/Chat-GPT-Image-Jun-28-2026-04-22-10-PM.png'} 
@@ -104,6 +82,28 @@ export function Hero() {
           {/* Engineering markers - Static */}
           <div className="absolute -bottom-6 -left-6 w-24 h-24 border-l-4 border-b-4 border-primary z-20" />
           <div className="absolute -top-6 -right-6 w-24 h-24 border-t-4 border-r-4 border-black z-20" />
+        </div>
+
+        <div className="flex flex-col sm:flex-row gap-6 justify-center animate-in fade-in slide-in-from-bottom-10 duration-1000 delay-500">
+          <Button 
+            asChild
+            size="lg"
+            className="rounded-none bg-primary hover:bg-black text-white h-16 px-10 transition-all duration-500 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1"
+          >
+            <a href="#portfolio" className="flex items-center gap-3 font-black uppercase tracking-[0.2em] text-sm">
+              VIEW DEPLOYMENTS <ArrowRight className="w-4 h-4" />
+            </a>
+          </Button>
+          <Button 
+            asChild
+            variant="outline"
+            size="lg"
+            className="rounded-none border-4 border-black hover:bg-black hover:text-white h-16 px-10 transition-all duration-500 font-black uppercase tracking-[0.2em] text-sm"
+          >
+            <a href="#contact">
+              SYSTEM_INIT
+            </a>
+          </Button>
         </div>
       </div>
     </section>
