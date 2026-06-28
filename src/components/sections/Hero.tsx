@@ -20,9 +20,9 @@ export function Hero() {
   return (
     <section id="home" className="relative pt-48 pb-32 overflow-hidden bg-white">
       {/* Background Layer: Excel Grid */}
-      <div className="absolute inset-0 bg-excel-grid opacity-80" />
+      <div className="absolute inset-0 bg-excel-grid opacity-80 z-0" />
       
-      {/* Dynamic Background Shapes - Opaque & Moving Downwards */}
+      {/* Dynamic Background Shapes - Opaque & Moving Downwards - Layered at the Back */}
       {/* Solid Red Square */}
       <div 
         className="geometric-shape w-32 h-32 top-20 right-10 bg-red-600 z-0" 
@@ -57,7 +57,7 @@ export function Hero() {
           </div>
           
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100 px-4">
-            Hi, I Am Sanath K S, I Craft Design ❤️
+            Hi, I Am <span className="text-primary">Sanath K S</span>, I Craft <span className="text-hollow">Design</span> ❤️
           </h1>
         </div>
 
