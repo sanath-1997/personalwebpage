@@ -17,28 +17,28 @@ export function AboutMe() {
   }, []);
 
   return (
-    <section id="about" className="py-40 relative overflow-hidden bg-background border-y-4 border-black/5">
-      {/* Background Excel Grid - High Visibility */}
+    <section id="about" className="py-40 relative overflow-hidden bg-white border-y-4 border-black/5">
+      {/* Background Excel Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-60 pointer-events-none" />
 
-      {/* Animated Background Geometric Elements - More Visible */}
+      {/* Animated Background Geometric Elements - Colorful Solid Plain Colors */}
       <div 
-        className="geometric-shape w-64 h-64 top-1/4 left-10 rotate-45 border-primary/60"
-        style={{ transform: `translateY(${scrollPos * 0.1}px) rotate(${45 + scrollPos * 0.03}deg)` }}
+        className="geometric-shape w-64 h-64 top-1/4 left-10 bg-green-500 opacity-10"
+        style={{ transform: `translateY(${scrollPos * 0.08}px) rotate(${scrollPos * 0.02}deg)` }}
       />
       <div 
-        className="geometric-shape w-40 h-40 bottom-1/4 right-20 -rotate-12 border-black/30"
-        style={{ transform: `translateY(${scrollPos * -0.05}px) rotate(${-12 + scrollPos * -0.02}deg)` }}
+        className="geometric-shape w-40 h-40 bottom-1/4 right-20 bg-blue-500 opacity-10"
+        style={{ transform: `translateY(${scrollPos * -0.06}px) rotate(${scrollPos * -0.01}deg)` }}
+      />
+      <div 
+        className="geometric-shape w-20 h-20 top-1/2 right-1/3 bg-red-500 opacity-15"
+        style={{ transform: `translateX(${scrollPos * 0.05}px) translateY(${scrollPos * 0.1}px)` }}
       />
       
-      {/* Intersecting Lines Graphics - More Visible */}
+      {/* Intersecting Lines Graphics */}
       <div 
         className="absolute top-0 right-1/4 w-px h-full bg-primary/20" 
         style={{ transform: `translateX(${scrollPos * 0.02}px)` }}
-      />
-      <div 
-        className="absolute left-0 bottom-1/3 w-full h-px bg-primary/20" 
-        style={{ transform: `translateY(${scrollPos * -0.02}px)` }}
       />
 
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-24 items-center relative z-10">
@@ -54,7 +54,6 @@ export function AboutMe() {
               ORIGIN: KERALA_IND
             </div>
           </div>
-          {/* Decorative Sharp Corner */}
           <div className="absolute -top-10 -right-10 w-40 h-40 border-t-8 border-r-8 border-primary z-0 transition-transform duration-500 group-hover:translate-x-4 group-hover:-translate-y-4" />
         </div>
         

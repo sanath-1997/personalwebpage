@@ -1,6 +1,6 @@
 "use client"
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 
 const projects = [
@@ -27,11 +27,31 @@ const projects = [
 ];
 
 export function Portfolio() {
+  const [scrollPos, setScrollPos] = useState(0);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrollPos(window.scrollY);
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   return (
-    <section id="portfolio" className="py-32 bg-background relative overflow-hidden">
-      {/* Background Grid - More Visible */}
+    <section id="portfolio" className="py-32 bg-white relative overflow-hidden">
+      {/* Background Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-40" />
       
+      {/* Dynamic Background Shapes */}
+      <div 
+        className="geometric-shape w-40 h-40 top-1/3 -right-10 bg-blue-500 opacity-10" 
+        style={{ transform: `translateY(${scrollPos * 0.1}px) rotate(${scrollPos * 0.04}deg)` }} 
+      />
+      <div 
+        className="geometric-shape w-32 h-32 bottom-20 left-10 bg-red-500 opacity-15" 
+        style={{ transform: `translateY(${scrollPos * -0.05}px) rotate(${scrollPos * -0.02}deg)` }} 
+      />
+
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="mb-24 space-y-4 text-center">
           <div className="text-primary font-black text-xs uppercase tracking-[0.4em]">03 // OUTPUT</div>

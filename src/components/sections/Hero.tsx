@@ -1,4 +1,3 @@
-
 "use client"
 
 import React, { useEffect, useState } from 'react';
@@ -20,25 +19,32 @@ export function Hero() {
 
   return (
     <section id="home" className="relative pt-48 pb-32 overflow-hidden bg-white">
-      {/* Background Layer: Excel Grid - High Visibility */}
+      {/* Background Layer: Excel Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-80" />
       
-      {/* Scroll-Driven Geometric Background Elements - Vibrant Red */}
+      {/* Scroll-Driven Geometric Background Elements - Plain Colors */}
+      {/* Red Square */}
       <div 
-        className="geometric-shape w-96 h-96 -top-20 -right-20 rotate-12 border-primary/40" 
-        style={{ transform: `translateY(${scrollPos * 0.15}px) rotate(${12 + scrollPos * 0.05}deg)` }} 
+        className="geometric-shape w-32 h-32 top-20 right-10 bg-red-500 opacity-20" 
+        style={{ transform: `translateY(${scrollPos * 0.15}px) rotate(${scrollPos * 0.05}deg)` }} 
       />
+      {/* Green Square */}
       <div 
-        className="geometric-shape w-48 h-48 bottom-40 left-10 -rotate-12 border-primary/50" 
-        style={{ transform: `translateY(${scrollPos * -0.1}px) rotate(${-12 + scrollPos * -0.02}deg)` }} 
+        className="geometric-shape w-48 h-48 top-1/2 -left-10 bg-green-500 opacity-15" 
+        style={{ transform: `translateY(${scrollPos * -0.12}px) rotate(${scrollPos * -0.03}deg)` }} 
+      />
+      {/* Blue Circle */}
+      <div 
+        className="geometric-shape w-24 h-24 bottom-20 right-1/4 rounded-full bg-blue-500 opacity-20" 
+        style={{ transform: `translateY(${scrollPos * 0.2}px)` }} 
       />
       
-      {/* Floating Triangle (SVG) */}
+      {/* Floating Triangle (Plain Blue) */}
       <div 
-        className="absolute top-1/2 left-[10%] opacity-40 pointer-events-none"
-        style={{ transform: `translateY(${scrollPos * 0.2}px) rotate(${scrollPos * 0.1}deg)` }}
+        className="absolute top-40 left-[15%] opacity-20 pointer-events-none"
+        style={{ transform: `translateY(${scrollPos * 0.25}px) rotate(${scrollPos * 0.1}deg)` }}
       >
-        <svg width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="currentColor" className="text-primary" strokeWidth="2">
+        <svg width="100" height="100" viewBox="0 0 100 100" fill="#3b82f6">
           <path d="M50 10L90 90H10L50 10Z" />
         </svg>
       </div>
@@ -50,14 +56,13 @@ export function Hero() {
             <span>Architecting Digital Dominance</span>
           </div>
           
-          {/* Main Heading - Every Word Capitalized, No Italics */}
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100 px-4">
             Hi, I Am Sanath K S, I Craft Design ❤️
           </h1>
         </div>
 
         {/* IMAGE WITH "ME" ARROW - STRICTLY STATIC */}
-        <div className="relative w-full max-w-2xl mb-12 group">
+        <div className="relative w-full max-w-2xl mb-12">
           {/* Curved Arrow Pointing to Image */}
           <div className="absolute -left-16 top-1/2 -translate-y-full hidden md:block animate-in fade-in slide-in-from-left-4 duration-1000 delay-700">
             <div className="relative">
@@ -71,7 +76,7 @@ export function Hero() {
             </div>
           </div>
 
-          <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,1)] border-[12px] border-white">
+          <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,1)] border-[12px] border-white overflow-hidden">
             <img 
               src={profileImg?.imageUrl || 'https://i.postimg.cc/nzzrfhT9/Chat-GPT-Image-Jun-28-2026-04-22-10-PM.png'} 
               alt="Sanath K S Profile"
@@ -79,12 +84,10 @@ export function Hero() {
             />
           </div>
           
-          {/* Engineering markers - Static */}
           <div className="absolute -bottom-6 -left-6 w-24 h-24 border-l-4 border-b-4 border-primary z-20" />
           <div className="absolute -top-6 -right-6 w-24 h-24 border-t-4 border-r-4 border-black z-20" />
         </div>
 
-        {/* New Description Text - Every Word Capitalized */}
         <div className="max-w-3xl mx-auto mb-16 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300">
           <p className="text-xl md:text-2xl text-black font-bold leading-relaxed tracking-tight border-l-8 border-primary pl-8 text-left">
             I Enjoy Building Modern Websites, Designing High-Quality Posters, And Creating Simple Technical Solutions Like Data Extraction, Mini CRM Systems, And Custom Business Tools.
