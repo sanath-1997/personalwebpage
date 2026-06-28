@@ -27,15 +27,31 @@ export function Skills() {
       {/* Background Dots */}
       <div className="absolute inset-0 bg-dots-red opacity-40" />
 
-      {/* Dynamic Background Shapes - 30% Opacity */}
+      {/* 3D Dynamic Background Shapes - 30% Opacity */}
+      {/* 3D Helix (Green) */}
       <div 
-        className="geometric-shape w-32 h-32 top-10 right-10 bg-green-600/30 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.4}px)` }} 
-      />
+        className="geometric-shape top-10 right-10 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.4}px) rotateZ(${scrollPos * 0.05}deg)` }} 
+      >
+        <svg width="100" height="150" viewBox="0 0 50 100" opacity="0.3">
+          <path d="M10 10 Q 40 25, 10 40 T 10 70 T 10 100" fill="none" stroke="#22c55e" strokeWidth="4" />
+        </svg>
+      </div>
+
+      {/* 3D Wired Cube (Blue) */}
       <div 
-        className="geometric-shape w-40 h-40 bottom-10 left-[10%] bg-blue-600/30 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.3}px) rotate(${scrollPos * 0.05}deg)` }} 
-      />
+        className="geometric-shape bottom-10 left-[10%] z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.3}px) rotateY(${scrollPos * 0.05}deg)` }} 
+      >
+        <svg width="120" height="120" viewBox="0 0 100 100" opacity="0.3">
+          <rect x="10" y="10" width="60" height="60" stroke="#3b82f6" strokeWidth="1" fill="none" />
+          <rect x="30" y="30" width="60" height="60" stroke="#3b82f6" strokeWidth="1" fill="none" />
+          <line x1="10" y1="10" x2="30" y2="30" stroke="#3b82f6" strokeWidth="1" />
+          <line x1="70" y1="10" x2="90" y2="30" stroke="#3b82f6" strokeWidth="1" />
+          <line x1="10" y1="70" x2="30" y2="90" stroke="#3b82f6" strokeWidth="1" />
+          <line x1="70" y1="70" x2="90" y2="90" stroke="#3b82f6" strokeWidth="1" />
+        </svg>
+      </div>
       
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative z-10">
         <div className="space-y-10">
@@ -46,7 +62,7 @@ export function Skills() {
             </h2>
           </div>
           <p className="text-black/60 text-lg font-medium leading-relaxed max-w-md">
-            A specialized engineering stack optimized for industrial efficiency, vibrant aesthetics, and high-conversion results.
+            A Specialized Engineering Stack Optimized For Industrial Efficiency, Vibrant Aesthetics, And High-Conversion Results.
           </p>
           <div className="grid grid-cols-2 gap-4">
             {['Canva Pro', 'Next.js 15', 'Google AI', 'Tailwind', 'Figma', 'Node.js'].map(tool => (

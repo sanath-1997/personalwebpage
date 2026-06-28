@@ -6,23 +6,23 @@ import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 const projects = [
   {
     id: 'portfolio-1',
-    title: 'A Clean minimalist Landing Page',
-    desc: 'High-conversion interface design'
+    title: 'A Clean Minimalist Landing Page',
+    desc: 'High-Conversion Interface Design'
   },
   {
     id: 'portfolio-2',
-    title: 'Retro style Graphic Poster',
-    desc: 'Vintage aesthetics, modern execution'
+    title: 'Retro Style Graphic Poster',
+    desc: 'Vintage Aesthetics, Modern Execution'
   },
   {
     id: 'portfolio-3',
     title: 'A Clean Thumbnail',
-    desc: 'Visual hooks for modern creators'
+    desc: 'Visual Hooks For Modern Creators'
   },
   {
     id: 'portfolio-4',
     title: 'Retro Graphic Poster',
-    desc: 'Striking visual storytelling'
+    desc: 'Striking Visual Storytelling'
   }
 ];
 
@@ -42,19 +42,32 @@ export function Portfolio() {
       {/* Background Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-40" />
       
-      {/* Dynamic Background Shapes - 30% Opacity */}
+      {/* 3D Dynamic Background Shapes - 30% Opacity */}
+      {/* 3D Wireframe Cube (Blue) */}
       <div 
-        className="geometric-shape w-40 h-40 top-1/3 -right-10 bg-blue-600/30 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.5}px) rotate(${scrollPos * 0.04}deg)` }} 
-      />
+        className="geometric-shape top-1/3 -right-10 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.5}px) rotateY(${scrollPos * 0.04}deg)` }} 
+      >
+        <svg width="150" height="150" viewBox="0 0 100 100" opacity="0.3">
+          <rect x="20" y="20" width="50" height="50" stroke="#3b82f6" strokeWidth="2" fill="none" />
+          <rect x="40" y="40" width="50" height="50" stroke="#3b82f6" strokeWidth="2" fill="none" />
+          <line x1="20" y1="20" x2="40" y2="40" stroke="#3b82f6" strokeWidth="2" />
+          <line x1="70" y1="20" x2="90" y2="40" stroke="#3b82f6" strokeWidth="2" />
+          <line x1="20" y1="70" x2="40" y2="90" stroke="#3b82f6" strokeWidth="2" />
+          <line x1="70" y1="70" x2="90" y2="90" stroke="#3b82f6" strokeWidth="2" />
+        </svg>
+      </div>
+
+      {/* 3D Rotating Pyramid (Red) */}
       <div 
-        className="geometric-shape w-32 h-32 bottom-20 left-10 bg-red-600/30 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.4}px) rotate(${scrollPos * -0.02}deg)` }} 
-      />
-      <div 
-        className="geometric-shape w-24 h-24 top-[20%] left-[20%] bg-green-600/30 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.6}px)` }} 
-      />
+        className="geometric-shape bottom-20 left-10 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.4}px) rotateX(${scrollPos * 0.1}deg)` }} 
+      >
+        <svg width="120" height="120" viewBox="0 0 100 100" opacity="0.3">
+          <path d="M50 10 L90 90 L10 90 Z" fill="#ef4444" />
+          <path d="M50 10 L50 90" stroke="white" strokeWidth="2" />
+        </svg>
+      </div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="mb-24 space-y-4 text-center">

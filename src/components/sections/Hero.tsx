@@ -22,30 +22,44 @@ export function Hero() {
       {/* Background Layer: Excel Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-80 z-0" />
       
-      {/* Dynamic Background Shapes - 30% Opacity & Moving Downwards - Layered at the Back */}
-      {/* Solid Red Square */}
+      {/* 3D Background Elements - 30% Opacity */}
+      {/* 3D Isometric Cube (Red) */}
       <div 
-        className="geometric-shape w-32 h-32 top-20 right-10 bg-red-600/30 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.4}px) rotate(${scrollPos * 0.05}deg)` }} 
-      />
-      {/* Solid Green Square */}
-      <div 
-        className="geometric-shape w-48 h-48 top-[30%] -left-10 bg-green-600/30 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.3}px) rotate(${scrollPos * -0.03}deg)` }} 
-      />
-      {/* Solid Blue Circle */}
-      <div 
-        className="geometric-shape w-24 h-24 top-[60%] right-1/4 rounded-full bg-blue-600/30 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.5}px)` }} 
-      />
-      
-      {/* Solid Blue Triangle */}
-      <div 
-        className="absolute top-40 left-[15%] pointer-events-none z-0"
-        style={{ transform: `translateY(${scrollPos * 0.6}px) rotate(${scrollPos * 0.1}deg)` }}
+        className="geometric-shape top-20 right-10 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.4}px) rotateX(${scrollPos * 0.1}deg) rotateY(${scrollPos * 0.05}deg)` }} 
       >
-        <svg width="100" height="100" viewBox="0 0 100 100" fill="#2563eb" fillOpacity="0.3">
-          <path d="M50 10L90 90H10L50 10Z" />
+        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" opacity="0.3">
+          <path d="M60 20 L100 40 L100 80 L60 100 L20 80 L20 40 Z" fill="#ef4444" />
+          <path d="M60 20 L60 60 L100 40 M60 60 L60 100 M60 60 L20 40" stroke="white" strokeWidth="2" />
+        </svg>
+      </div>
+
+      {/* 3D Wireframe Pyramid (Green) */}
+      <div 
+        className="geometric-shape top-[40%] -left-10 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.3}px) rotateZ(${scrollPos * 0.03}deg)` }} 
+      >
+        <svg width="150" height="150" viewBox="0 0 100 100" fill="none" opacity="0.3">
+          <path d="M50 10 L90 80 L10 80 Z" stroke="#22c55e" strokeWidth="2" />
+          <path d="M50 10 L50 80 M50 10 L30 80 M50 10 L70 80" stroke="#22c55e" strokeWidth="1" />
+        </svg>
+      </div>
+
+      {/* 3D Sphere (Blue) */}
+      <div 
+        className="geometric-shape top-[70%] right-[15%] z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.5}px)` }} 
+      >
+        <svg width="100" height="100" viewBox="0 0 100 100" opacity="0.3">
+          <defs>
+            <radialGradient id="sphereGrad" cx="30%" cy="30%" r="70%">
+              <stop offset="0%" stopColor="#3b82f6" />
+              <stop offset="100%" stopColor="#1d4ed8" />
+            </radialGradient>
+          </defs>
+          <circle cx="50" cy="50" r="40" fill="url(#sphereGrad)" />
+          <ellipse cx="50" cy="50" rx="40" ry="15" stroke="white" strokeWidth="0.5" fill="none" transform="rotate(30, 50, 50)" />
+          <ellipse cx="50" cy="50" rx="40" ry="15" stroke="white" strokeWidth="0.5" fill="none" transform="rotate(120, 50, 50)" />
         </svg>
       </div>
 
@@ -64,12 +78,12 @@ export function Hero() {
         {/* IMAGE - STRICTLY STATIC */}
         <div className="relative w-full max-w-2xl mb-12">
           {/* Curved Arrow Pointing to Image */}
-          <div className="absolute -left-16 top-1/2 -translate-y-full hidden md:block animate-in fade-in slide-in-from-left-4 duration-1000 delay-700">
+          <div className="absolute -left-20 top-1/2 -translate-y-full hidden md:block animate-in fade-in slide-in-from-left-4 duration-1000 delay-700">
             <div className="relative">
-              <span className="absolute -top-10 left-0 font-headline font-bold text-primary text-2xl rotate-[-15deg] uppercase tracking-tighter">
+              <span className="absolute -top-12 left-0 font-headline font-bold text-primary text-3xl rotate-[-15deg] uppercase tracking-tighter">
                 Me
               </span>
-              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" className="text-primary">
+              <svg width="80" height="80" viewBox="0 0 60 60" fill="none" className="text-primary">
                 <path d="M10 10 C 25 10, 45 25, 45 50" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeDasharray="5 5" />
                 <path d="M38 42 L 45 50 L 53 42" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
               </svg>
