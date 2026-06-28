@@ -52,12 +52,12 @@ export function Hero() {
           </div>
           
           <h1 className="text-5xl md:text-8xl font-headline font-bold leading-[1.1] text-black tracking-tighter animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100">
-            Hi, I am <span className="text-primary italic">Sanath K S</span>,<br />
-            I craft <span className="text-transparent" style={{ WebkitTextStroke: '2px #ef4444' }}>design ❤️</span>
+            Hi, I Am <span className="text-primary">Sanath K S</span>,<br />
+            I Craft <span className="text-transparent" style={{ WebkitTextStroke: '2px #ef4444' }}>Design ❤️</span>
           </h1>
           
           <p className="text-xl md:text-2xl text-black/70 max-w-2xl mx-auto font-medium leading-relaxed tracking-tight border-b-4 border-primary pb-6 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200">
-            Bridging industrial precision with vibrant energy. Delivering high-conversion digital systems globally.
+            Bridging Industrial Precision With Vibrant Energy. Delivering High-Conversion Digital Systems Globally.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-6 pt-6 justify-center animate-in fade-in slide-in-from-bottom-10 duration-1000 delay-300">
