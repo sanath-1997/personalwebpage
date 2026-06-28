@@ -66,19 +66,19 @@ export function MyWork() {
                   <CarouselContent className="h-full">
                     {posters.map((poster, index) => (
                       <CarouselItem key={index} className="h-full">
-                        <div className="relative w-full h-full overflow-hidden">
+                        <div className="relative w-full h-full overflow-hidden bg-white">
                           <Image 
                             src={poster.imageUrl} 
                             alt={`Poster ${index + 1}`}
                             fill
-                            className="object-cover"
+                            className="object-contain"
                           />
                         </div>
                       </CarouselItem>
                     ))}
                   </CarouselContent>
-                  <CarouselPrevious className="left-2 bg-black text-white hover:bg-primary border-none" />
-                  <CarouselNext className="right-2 bg-black text-white hover:bg-primary border-none" />
+                  <CarouselPrevious className="left-2 bg-black text-white hover:bg-primary border-none z-20" />
+                  <CarouselNext className="right-2 bg-black text-white hover:bg-primary border-none z-20" />
                 </Carousel>
               </div>
             </div>

@@ -16,7 +16,7 @@ export function Hero() {
           </h1>
         </div>
 
-        {/* Static Image Area */}
+        {/* Static Profile Image */}
         <div className="relative w-full max-w-2xl mb-12">
           <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(0,0,0,1)] border-[12px] border-white overflow-hidden">
             <img 
