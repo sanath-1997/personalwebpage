@@ -20,7 +20,7 @@ export function Hero() {
   }, []);
 
   return (
-    <section id="home" className="relative pt-48 pb-32 overflow-hidden bg-white">
+    <section id="home" className="relative pt-56 pb-32 overflow-hidden bg-white">
       {/* Background Layer: Excel Grid - High Visibility */}
       <div className="absolute inset-0 bg-excel-grid opacity-80" />
       
@@ -45,37 +45,31 @@ export function Hero() {
       </div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10 flex flex-col items-center text-center">
-        <div className="space-y-8 mb-12 max-w-4xl">
+        <div className="space-y-8 mb-16 max-w-5xl">
           <div className="inline-flex items-center space-x-3 px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full text-primary text-[10px] font-black uppercase tracking-[0.3em] animate-in fade-in slide-in-from-top-4 duration-700">
             <Sparkles className="w-3 h-3" />
             <span>Architecting Digital Dominance</span>
           </div>
           
-          <h1 className="text-5xl md:text-8xl font-headline font-bold leading-[1.1] text-black tracking-tighter animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100">
-            Hi, I Am <span className="text-primary">Sanath K S</span>,<br />
-            I Craft <span className="text-transparent" style={{ WebkitTextStroke: '2px #ef4444' }}>Design ❤️</span>
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100 px-4">
+            Hi, I Am <span className="text-primary">Sanath K S</span>, I Craft <span className="text-transparent" style={{ WebkitTextStroke: '1.5px #ef4444' }}>Design ❤️</span>
           </h1>
           
-          <p className="text-xl md:text-2xl text-black/70 max-w-2xl mx-auto font-medium leading-relaxed tracking-tight border-b-4 border-primary pb-6 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200">
+          <p className="text-xl md:text-2xl text-black/70 max-w-3xl mx-auto font-medium leading-relaxed tracking-tight border-b-4 border-primary pb-8 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200">
             Bridging Industrial Precision With Vibrant Energy. Delivering High-Conversion Digital Systems Globally.
           </p>
         </div>
 
         {/* IMAGE PLACED DIRECTLY BELOW TAGLINE - STRICTLY STATIC */}
-        <div className="relative w-full max-w-4xl mb-16 animate-in fade-in zoom-in duration-1000 delay-300">
-          {/* Background elements that animate */}
-          <div className="absolute inset-0 bg-primary/5 rounded-full blur-[120px] animate-pulse" />
-          
+        <div className="relative w-full max-w-5xl mb-16">
           {/* Static background frame */}
-          <div className="absolute -inset-4 border-2 border-primary/20" />
+          <div className="absolute -inset-4 border-2 border-primary/10" />
           
-          <div className="relative z-10 w-full aspect-[16/9] border-[12px] border-white bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,0.1)] overflow-hidden">
-            <Image 
+          <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,0.1)] border-[12px] border-white">
+            <img 
               src={profileImg?.imageUrl || 'https://i.postimg.cc/nzzrfhT9/Chat-GPT-Image-Jun-28-2026-04-22-10-PM.png'} 
               alt="Sanath K S Profile"
-              fill
-              className="object-cover"
-              priority
+              className="max-w-full h-auto object-contain block"
             />
           </div>
           
