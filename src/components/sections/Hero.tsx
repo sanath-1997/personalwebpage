@@ -1,3 +1,4 @@
+
 "use client"
 
 import React from 'react';
@@ -16,7 +17,7 @@ export function Hero() {
       <div className="geometric-wireframe w-32 h-32 bottom-20 right-10 -rotate-12 border-primary/20" />
       
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center relative z-10">
-        <div className="space-y-8">
+        <div className="space-y-8 animate-fade-up">
           <div className="inline-flex items-center space-x-2 px-3 py-1 border border-black text-black text-[10px] font-bold uppercase tracking-[0.2em]">
             <Star className="w-3 h-3 text-primary fill-primary" />
             <span>Designer // Developer</span>
@@ -32,10 +33,16 @@ export function Hero() {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 pt-4">
-            <a href="#portfolio" className="btn-sharp bg-black text-white hover:bg-primary hover:border-primary flex items-center justify-center gap-2">
+            <a 
+              href="#portfolio" 
+              className="btn-sharp bg-black text-white hover:bg-primary hover:border-primary flex items-center justify-center gap-2 transition-all duration-300"
+            >
               VIEW PROJECTS <ArrowRight className="w-4 h-4" />
             </a>
-            <a href="#contact" className="btn-sharp bg-transparent text-black hover:bg-black hover:text-white flex items-center justify-center">
+            <a 
+              href="#contact" 
+              className="btn-sharp bg-transparent text-black hover:bg-black hover:text-white flex items-center justify-center transition-all duration-300"
+            >
               GET IN TOUCH
             </a>
           </div>
@@ -47,7 +54,10 @@ export function Hero() {
             <div className="absolute inset-0 border border-black/20 -m-4 pointer-events-none" />
             <div className="absolute inset-0 border border-black/10 -m-8 pointer-events-none" />
             
-            <div className="relative z-10 w-full h-full border border-black bg-white overflow-hidden grayscale hover:grayscale-0 transition-all duration-700">
+            {/* 
+              STRICTLY STATIC: No hover transitions or scaling 
+            */}
+            <div className="relative z-10 w-full h-full border border-black bg-white overflow-hidden grayscale">
               <Image 
                 src={profileImg?.imageUrl || ''} 
                 alt="Sanath K S Profile"
