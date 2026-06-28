@@ -54,7 +54,7 @@
 
 .geometric-shape {
   @apply absolute pointer-events-none transition-transform duration-75 ease-out;
-  z-index: 0;
+  /* Removed global opacity to allow solid colors as requested */
 }
 
 @keyframes float-slow {

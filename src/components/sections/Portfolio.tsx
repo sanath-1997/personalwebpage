@@ -42,14 +42,18 @@ export function Portfolio() {
       {/* Background Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-40" />
       
-      {/* Dynamic Background Shapes */}
+      {/* Dynamic Background Shapes - Solid Colors */}
       <div 
-        className="geometric-shape w-40 h-40 top-1/3 -right-10 bg-blue-500 opacity-10" 
-        style={{ transform: `translateY(${scrollPos * 0.1}px) rotate(${scrollPos * 0.04}deg)` }} 
+        className="geometric-shape w-40 h-40 top-1/3 -right-10 bg-blue-600 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.5}px) rotate(${scrollPos * 0.04}deg)` }} 
       />
       <div 
-        className="geometric-shape w-32 h-32 bottom-20 left-10 bg-red-500 opacity-15" 
-        style={{ transform: `translateY(${scrollPos * -0.05}px) rotate(${scrollPos * -0.02}deg)` }} 
+        className="geometric-shape w-32 h-32 bottom-20 left-10 bg-red-600 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.4}px) rotate(${scrollPos * -0.02}deg)` }} 
+      />
+      <div 
+        className="geometric-shape w-24 h-24 top-[20%] left-[20%] bg-green-600 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.6}px)` }} 
       />
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">

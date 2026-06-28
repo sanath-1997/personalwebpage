@@ -22,29 +22,29 @@ export function Hero() {
       {/* Background Layer: Excel Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-80" />
       
-      {/* Scroll-Driven Geometric Background Elements - Plain Colors */}
-      {/* Red Square */}
+      {/* Dynamic Background Shapes - Opaque & Moving Downwards */}
+      {/* Solid Red Square */}
       <div 
-        className="geometric-shape w-32 h-32 top-20 right-10 bg-red-500 opacity-20" 
-        style={{ transform: `translateY(${scrollPos * 0.15}px) rotate(${scrollPos * 0.05}deg)` }} 
+        className="geometric-shape w-32 h-32 top-20 right-10 bg-red-600 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.4}px) rotate(${scrollPos * 0.05}deg)` }} 
       />
-      {/* Green Square */}
+      {/* Solid Green Square */}
       <div 
-        className="geometric-shape w-48 h-48 top-1/2 -left-10 bg-green-500 opacity-15" 
-        style={{ transform: `translateY(${scrollPos * -0.12}px) rotate(${scrollPos * -0.03}deg)` }} 
+        className="geometric-shape w-48 h-48 top-[30%] -left-10 bg-green-600 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.3}px) rotate(${scrollPos * -0.03}deg)` }} 
       />
-      {/* Blue Circle */}
+      {/* Solid Blue Circle */}
       <div 
-        className="geometric-shape w-24 h-24 bottom-20 right-1/4 rounded-full bg-blue-500 opacity-20" 
-        style={{ transform: `translateY(${scrollPos * 0.2}px)` }} 
+        className="geometric-shape w-24 h-24 top-[60%] right-1/4 rounded-full bg-blue-600 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.5}px)` }} 
       />
       
-      {/* Floating Triangle (Plain Blue) */}
+      {/* Solid Blue Triangle */}
       <div 
-        className="absolute top-40 left-[15%] opacity-20 pointer-events-none"
-        style={{ transform: `translateY(${scrollPos * 0.25}px) rotate(${scrollPos * 0.1}deg)` }}
+        className="absolute top-40 left-[15%] pointer-events-none z-0"
+        style={{ transform: `translateY(${scrollPos * 0.6}px) rotate(${scrollPos * 0.1}deg)` }}
       >
-        <svg width="100" height="100" viewBox="0 0 100 100" fill="#3b82f6">
+        <svg width="100" height="100" viewBox="0 0 100 100" fill="#2563eb">
           <path d="M50 10L90 90H10L50 10Z" />
         </svg>
       </div>
@@ -61,7 +61,7 @@ export function Hero() {
           </h1>
         </div>
 
-        {/* IMAGE WITH "ME" ARROW - STRICTLY STATIC */}
+        {/* IMAGE - STRICTLY STATIC */}
         <div className="relative w-full max-w-2xl mb-12">
           {/* Curved Arrow Pointing to Image */}
           <div className="absolute -left-16 top-1/2 -translate-y-full hidden md:block animate-in fade-in slide-in-from-left-4 duration-1000 delay-700">

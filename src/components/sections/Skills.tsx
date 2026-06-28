@@ -1,6 +1,6 @@
 "use client"
 
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 
 const skills = [
   { name: 'Systematic Design', level: 95 },
@@ -12,10 +12,30 @@ const skills = [
 ];
 
 export function Skills() {
+  const [scrollPos, setScrollPos] = useState(0);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrollPos(window.scrollY);
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
   return (
     <section className="py-32 bg-background relative overflow-hidden border-y-2 border-black">
-      {/* Background Dots - More Visible */}
+      {/* Background Dots */}
       <div className="absolute inset-0 bg-dots-red opacity-40" />
+
+      {/* Dynamic Background Shapes - Solid Colors */}
+      <div 
+        className="geometric-shape w-32 h-32 top-10 right-10 bg-green-600 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.4}px)` }} 
+      />
+      <div 
+        className="geometric-shape w-40 h-40 bottom-10 left-[10%] bg-blue-600 z-0" 
+        style={{ transform: `translateY(${scrollPos * 0.3}px) rotate(${scrollPos * 0.05}deg)` }} 
+      />
       
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative z-10">
         <div className="space-y-10">
