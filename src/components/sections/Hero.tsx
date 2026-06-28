@@ -75,19 +75,13 @@ export function Hero() {
           </h1>
         </div>
 
-        {/* IMAGE - STRICTLY STATIC */}
+        {/* IMAGE AREA */}
         <div className="relative w-full max-w-2xl mb-12">
-          {/* Curved Arrow Pointing to Image */}
-          <div className="absolute -left-20 top-1/2 -translate-y-full hidden md:block animate-in fade-in slide-in-from-left-4 duration-1000 delay-700">
-            <div className="relative">
-              <span className="absolute -top-12 left-0 font-headline font-bold text-primary text-3xl rotate-[-15deg] uppercase tracking-tighter">
-                Me
-              </span>
-              <svg width="80" height="80" viewBox="0 0 60 60" fill="none" className="text-primary">
-                <path d="M10 10 C 25 10, 45 25, 45 50" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeDasharray="5 5" />
-                <path d="M38 42 L 45 50 L 53 42" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
-              </svg>
-            </div>
+          {/* About Me Heading above the Image */}
+          <div className="absolute -top-12 left-0 z-20 animate-in fade-in slide-in-from-left-4 duration-1000 delay-700">
+            <h2 className="text-primary font-headline font-bold text-3xl md:text-4xl tracking-tighter italic">
+              About Me
+            </h2>
           </div>
 
           <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,1)] border-[12px] border-white overflow-hidden">
@@ -115,7 +109,7 @@ export function Hero() {
             className="rounded-none bg-primary hover:bg-black text-white h-16 px-10 transition-all duration-500 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1"
           >
             <a href="#portfolio" className="flex items-center gap-3 font-black uppercase tracking-[0.2em] text-sm">
-              VIEW DEPLOYMENTS <ArrowRight className="w-4 h-4" />
+              View Deployments <ArrowRight className="w-4 h-4" />
             </a>
           </Button>
           <Button 
@@ -125,7 +119,7 @@ export function Hero() {
             className="rounded-none border-4 border-black hover:bg-black hover:text-white h-16 px-10 transition-all duration-500 font-black uppercase tracking-[0.2em] text-sm"
           >
             <a href="#contact">
-              SYSTEM_INIT
+              System Init
             </a>
           </Button>
         </div>
