@@ -2,7 +2,6 @@
 "use client"
 
 import React, { useEffect, useState } from 'react';
-import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { ArrowRight, Sparkles } from 'lucide-react';
 import { PlaceHolderImages } from '@/app/lib/placeholder-images';
@@ -20,11 +19,11 @@ export function Hero() {
   }, []);
 
   return (
-    <section id="home" className="relative pt-56 pb-32 overflow-hidden bg-white">
+    <section id="home" className="relative pt-48 pb-32 overflow-hidden bg-white">
       {/* Background Layer: Excel Grid - High Visibility */}
       <div className="absolute inset-0 bg-excel-grid opacity-80" />
       
-      {/* Scroll-Driven Geometric Background Elements - More Visible */}
+      {/* Scroll-Driven Geometric Background Elements - Vibrant Red */}
       <div 
         className="geometric-shape w-96 h-96 -top-20 -right-20 rotate-12 border-primary/40" 
         style={{ transform: `translateY(${scrollPos * 0.15}px) rotate(${12 + scrollPos * 0.05}deg)` }} 
@@ -34,7 +33,7 @@ export function Hero() {
         style={{ transform: `translateY(${scrollPos * -0.1}px) rotate(${-12 + scrollPos * -0.02}deg)` }} 
       />
       
-      {/* Floating Triangle (SVG) - More Visible */}
+      {/* Floating Triangle (SVG) */}
       <div 
         className="absolute top-1/2 left-[10%] opacity-40 pointer-events-none"
         style={{ transform: `translateY(${scrollPos * 0.2}px) rotate(${scrollPos * 0.1}deg)` }}
@@ -51,21 +50,28 @@ export function Hero() {
             <span>Architecting Digital Dominance</span>
           </div>
           
+          {/* Main Heading - Every Word Capitalized, No Italics */}
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100 px-4">
-            Hi, I Am <span className="text-primary">Sanath K S</span>, I Craft <span className="text-transparent" style={{ WebkitTextStroke: '1.5px #ef4444' }}>Design ❤️</span>
+            Hi, I Am Sanath K S, I Craft Design ❤️
           </h1>
-          
-          <p className="text-xl md:text-2xl text-black/70 max-w-3xl mx-auto font-medium leading-relaxed tracking-tight border-b-4 border-primary pb-8 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-200">
-            Bridging Industrial Precision With Vibrant Energy. Delivering High-Conversion Digital Systems Globally.
-          </p>
         </div>
 
-        {/* IMAGE PLACED DIRECTLY BELOW TAGLINE - STRICTLY STATIC */}
-        <div className="relative w-full max-w-5xl mb-16">
-          {/* Static background frame */}
-          <div className="absolute -inset-4 border-2 border-primary/10" />
-          
-          <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,0.1)] border-[12px] border-white">
+        {/* IMAGE WITH "ME" ARROW - STRICTLY STATIC */}
+        <div className="relative w-full max-w-2xl mb-12 group">
+          {/* Curved Arrow Pointing to Image */}
+          <div className="absolute -left-16 top-1/2 -translate-y-full hidden md:block animate-in fade-in slide-in-from-left-4 duration-1000 delay-700">
+            <div className="relative">
+              <span className="absolute -top-10 left-0 font-headline font-bold text-primary text-2xl rotate-[-15deg] uppercase tracking-tighter">
+                Me
+              </span>
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" className="text-primary">
+                <path d="M10 10 C 25 10, 45 25, 45 50" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeDasharray="5 5" />
+                <path d="M38 42 L 45 50 L 53 42" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </div>
+          </div>
+
+          <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,1)] border-[12px] border-white">
             <img 
               src={profileImg?.imageUrl || 'https://i.postimg.cc/nzzrfhT9/Chat-GPT-Image-Jun-28-2026-04-22-10-PM.png'} 
               alt="Sanath K S Profile"
@@ -76,6 +82,13 @@ export function Hero() {
           {/* Engineering markers - Static */}
           <div className="absolute -bottom-6 -left-6 w-24 h-24 border-l-4 border-b-4 border-primary z-20" />
           <div className="absolute -top-6 -right-6 w-24 h-24 border-t-4 border-r-4 border-black z-20" />
+        </div>
+
+        {/* New Description Text - Every Word Capitalized */}
+        <div className="max-w-3xl mx-auto mb-16 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300">
+          <p className="text-xl md:text-2xl text-black font-bold leading-relaxed tracking-tight border-l-8 border-primary pl-8 text-left">
+            I Enjoy Building Modern Websites, Designing High-Quality Posters, And Creating Simple Technical Solutions Like Data Extraction, Mini CRM Systems, And Custom Business Tools.
+          </p>
         </div>
 
         <div className="flex flex-col sm:flex-row gap-6 justify-center animate-in fade-in slide-in-from-bottom-10 duration-1000 delay-500">
