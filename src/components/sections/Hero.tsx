@@ -26,9 +26,9 @@ export function Hero() {
       {/* 3D Isometric Cube (Red) */}
       <div 
         className="geometric-shape top-20 right-10 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.4}px) rotateX(${scrollPos * 0.1}deg) rotateY(${scrollPos * 0.05}deg)` }} 
+        style={{ transform: `translateY(${scrollPos * 0.4}px) rotateX(${scrollPos * 0.1}deg) rotateY(${scrollPos * 0.05}deg)`, opacity: 0.3 }} 
       >
-        <svg width="120" height="120" viewBox="0 0 120 120" fill="none" opacity="0.3">
+        <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
           <path d="M60 20 L100 40 L100 80 L60 100 L20 80 L20 40 Z" fill="#ef4444" />
           <path d="M60 20 L60 60 L100 40 M60 60 L60 100 M60 60 L20 40" stroke="white" strokeWidth="2" />
         </svg>
@@ -37,9 +37,9 @@ export function Hero() {
       {/* 3D Wireframe Pyramid (Green) */}
       <div 
         className="geometric-shape top-[40%] -left-10 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.3}px) rotateZ(${scrollPos * 0.03}deg)` }} 
+        style={{ transform: `translateY(${scrollPos * 0.3}px) rotateZ(${scrollPos * 0.03}deg)`, opacity: 0.3 }} 
       >
-        <svg width="150" height="150" viewBox="0 0 100 100" fill="none" opacity="0.3">
+        <svg width="150" height="150" viewBox="0 0 100 100" fill="none">
           <path d="M50 10 L90 80 L10 80 Z" stroke="#22c55e" strokeWidth="2" />
           <path d="M50 10 L50 80 M50 10 L30 80 M50 10 L70 80" stroke="#22c55e" strokeWidth="1" />
         </svg>
@@ -48,9 +48,9 @@ export function Hero() {
       {/* 3D Sphere (Blue) */}
       <div 
         className="geometric-shape top-[70%] right-[15%] z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.5}px)` }} 
+        style={{ transform: `translateY(${scrollPos * 0.5}px)`, opacity: 0.3 }} 
       >
-        <svg width="100" height="100" viewBox="0 0 100 100" opacity="0.3">
+        <svg width="100" height="100" viewBox="0 0 100 100">
           <defs>
             <radialGradient id="sphereGrad" cx="30%" cy="30%" r="70%">
               <stop offset="0%" stopColor="#3b82f6" />
@@ -71,19 +71,12 @@ export function Hero() {
           </div>
           
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100 px-4">
-            Hi, I Am <span className="text-primary">Sanath K S</span>, I Craft <span className="text-hollow">Design</span> ❤️
+            Hi, I Am <span className="text-primary font-bold">Sanath K S</span>, I Craft <span className="text-hollow">Design</span> ❤️
           </h1>
         </div>
 
         {/* IMAGE AREA */}
         <div className="relative w-full max-w-2xl mb-12">
-          {/* About Me Heading above the Image */}
-          <div className="absolute -top-12 left-0 z-20 animate-in fade-in slide-in-from-left-4 duration-1000 delay-700">
-            <h2 className="text-primary font-headline font-bold text-3xl md:text-4xl tracking-tighter italic">
-              About Me
-            </h2>
-          </div>
-
           <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,1)] border-[12px] border-white overflow-hidden">
             <img 
               src={profileImg?.imageUrl || 'https://i.postimg.cc/nzzrfhT9/Chat-GPT-Image-Jun-28-2026-04-22-10-PM.png'} 
@@ -94,6 +87,13 @@ export function Hero() {
           
           <div className="absolute -bottom-6 -left-6 w-24 h-24 border-l-4 border-b-4 border-primary z-20" />
           <div className="absolute -top-6 -right-6 w-24 h-24 border-t-4 border-r-4 border-black z-20" />
+        </div>
+
+        {/* ABOUT ME HEADING BELOW IMAGE */}
+        <div className="mb-8 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-700">
+          <h2 className="text-primary font-headline font-bold text-3xl md:text-4xl tracking-tighter">
+            About Me
+          </h2>
         </div>
 
         <div className="max-w-3xl mx-auto mb-16 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300">
