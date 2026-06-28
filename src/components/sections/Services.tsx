@@ -9,55 +9,48 @@ import {
   Video, 
   Image as ImageIcon
 } from 'lucide-react';
-import { cn } from '@/lib/utils';
 
 const services = [
   {
     title: 'Personal Webpage',
     desc: 'Modern, responsive webpage tailored to your unique identity.',
     icon: Globe,
-    color: 'text-blue-400'
   },
   {
     title: 'Canva Posters',
     desc: 'Professional posters for events, businesses, and more.',
     icon: Palette,
-    color: 'text-purple-400'
   },
   {
     title: 'YouTube Thumbnails',
     desc: 'High-CTR thumbnails that grab attention and boost views.',
     icon: Youtube,
-    color: 'text-red-400'
   },
   {
     title: 'Social Media Designs',
     desc: 'Consistent and engaging graphics for your social platforms.',
     icon: Share2,
-    color: 'text-pink-400'
   },
   {
     title: 'Video Editing',
     desc: 'Clean edits for Reels, Shorts, and professional presentations.',
     icon: Video,
-    color: 'text-emerald-400'
   },
   {
     title: 'Brand Identity',
     desc: 'Crafting unique visual identities that make your brand memorable.',
     icon: ImageIcon,
-    color: 'text-yellow-400'
   }
 ];
 
 export function Services() {
   return (
-    <section id="services" className="py-24">
+    <section id="services" className="py-24 bg-white">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <h2 className="text-4xl md:text-5xl font-headline font-bold">Premium <span className="text-primary">Services</span> for Creators.</h2>
-          <p className="text-muted-foreground text-lg">
-            I offer a wide range of creative solutions designed to elevate your brand and help you connect with your audience.
+          <h2 className="text-4xl md:text-5xl font-headline font-bold text-primary">Premium <span className="text-black">Services</span>.</h2>
+          <p className="text-black text-lg">
+            I offer a wide range of creative solutions designed to elevate your brand.
           </p>
         </div>
         
@@ -65,13 +58,13 @@ export function Services() {
           {services.map((s, idx) => (
             <div 
               key={idx} 
-              className="glass-card p-8 rounded-2xl group hover:bg-primary/5 transition-all duration-300"
+              className="p-8 rounded-md bg-white border border-border hover:border-primary group transition-all duration-300 shadow-sm"
             >
-              <div className={cn("w-12 h-12 rounded-xl bg-white/5 flex items-center justify-center mb-6 group-hover:scale-110 transition-transform", s.color)}>
-                <s.icon className="w-6 h-6" />
+              <div className="w-12 h-12 rounded-md bg-primary/5 flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
+                <s.icon className="w-6 h-6 text-primary group-hover:text-white" />
               </div>
-              <h3 className="text-xl font-headline font-bold mb-3">{s.title}</h3>
-              <p className="text-muted-foreground leading-relaxed">
+              <h3 className="text-xl font-headline font-bold mb-3 text-black group-hover:text-primary transition-colors">{s.title}</h3>
+              <p className="text-black/70 text-sm leading-relaxed">
                 {s.desc}
               </p>
             </div>
