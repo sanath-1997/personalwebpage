@@ -1,7 +1,7 @@
 
 "use client"
 
-import React from 'react';
+import React, { useState } from 'react';
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 import { 
@@ -12,13 +12,17 @@ import {
   CarouselPrevious 
 } from '@/components/ui/carousel';
 import { ExternalLink } from 'lucide-react';
+import Autoplay from 'embla-carousel-autoplay';
 
 export function MyWork() {
-  const coffeeImg = PlaceHolderImages.find(img => img.id === 'work-coffee');
   const dataImg = PlaceHolderImages.find(img => img.id === 'work-data');
   const crmImg = PlaceHolderImages.find(img => img.id === 'crm-loan');
   const expenseImg = PlaceHolderImages.find(img => img.id === 'expense-manager');
   const posters = PlaceHolderImages.filter(img => img.id.startsWith('poster-'));
+
+  const [autoplayPlugin] = useState(() => 
+    Autoplay({ delay: 500, stopOnInteraction: false })
+  );
 
   return (
     <section id="work" className="py-32 bg-white/50 relative z-10 border-t-4 border-black flex flex-col items-center">
@@ -28,7 +32,7 @@ export function MyWork() {
         </h2>
 
         <div className="flex flex-col gap-24 items-center">
-          {/* Featured Project: Coffee Shop Website - Full Width Hero */}
+          {/* Featured Project: Coffee Shop Website - High Quality Image */}
           <div className="w-full max-w-5xl group space-y-6">
             <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
               Coffee Shop Website
@@ -40,10 +44,11 @@ export function MyWork() {
               className="block relative aspect-video bg-black border-[12px] border-white shadow-[20px_20px_0px_0px_rgba(0,0,0,1)] overflow-hidden transition-all duration-500 hover:scale-[1.01]"
             >
               <Image 
-                src={coffeeImg?.imageUrl || ''} 
-                alt="Coffee Shop Website"
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1920&auto=format&fit=crop" 
+                alt="High Quality Coffee Shop Website"
                 fill
                 className="object-cover"
+                data-ai-hint="coffee shop"
               />
               <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                 <div className="bg-white text-black px-8 py-4 font-black text-xs uppercase tracking-widest flex items-center gap-3">
@@ -56,13 +61,19 @@ export function MyWork() {
           {/* Strict 2x2 Grid for Remaining Projects */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24 w-full max-w-6xl">
             
-            {/* Project 2: High Quality Posters (Carousel) */}
+            {/* Project 2: High Quality Posters (Auto-swipe 0.5s) */}
             <div className="space-y-6 flex flex-col h-full">
               <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
                 High Quality Posters
               </h3>
-              <div className="relative flex-1 bg-white border-2 border-black p-4 shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] aspect-[4/5] md:aspect-square lg:aspect-video">
-                <Carousel className="w-full h-full">
+              <div className="relative flex-1 bg-white border-2 border-black p-4 shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] aspect-square md:aspect-square">
+                <Carousel 
+                  className="w-full h-full"
+                  plugins={[autoplayPlugin]}
+                  opts={{
+                    loop: true,
+                  }}
+                >
                   <CarouselContent className="h-full">
                     {posters.map((poster, index) => (
                       <CarouselItem key={index} className="h-full flex items-center justify-center">
@@ -76,8 +87,8 @@ export function MyWork() {
                       </CarouselItem>
                     ))}
                   </CarouselContent>
-                  <CarouselPrevious className="left-2 bg-black text-white hover:bg-primary border-none z-20" />
-                  <CarouselNext className="right-2 bg-black text-white hover:bg-primary border-none z-20" />
+                  <CarouselPrevious className="hidden md:flex left-2 bg-black text-white hover:bg-primary border-none z-20" />
+                  <CarouselNext className="hidden md:flex right-2 bg-black text-white hover:bg-primary border-none z-20" />
                 </Carousel>
               </div>
             </div>
