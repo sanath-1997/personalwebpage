@@ -42,13 +42,13 @@
 
 .bg-excel-grid {
   background-image: 
-    linear-gradient(to right, rgba(239, 68, 68, 0.08) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(239, 68, 68, 0.08) 1px, transparent 1px);
+    linear-gradient(to right, rgba(239, 68, 68, 0.12) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(239, 68, 68, 0.12) 1px, transparent 1px);
   background-size: 50px 50px;
 }
 
 .bg-dots-red {
-  background-image: radial-gradient(rgba(239, 68, 68, 0.15) 1px, transparent 1px);
+  background-image: radial-gradient(rgba(239, 68, 68, 0.2) 1px, transparent 1px);
   background-size: 20px 20px;
 }
 
@@ -57,7 +57,7 @@
 }
 
 .geometric-shape {
-  @apply absolute border-2 border-primary/20 pointer-events-none transition-transform duration-75 ease-out;
+  @apply absolute border-2 border-primary/30 pointer-events-none transition-transform duration-75 ease-out;
   z-index: 0;
 }
 

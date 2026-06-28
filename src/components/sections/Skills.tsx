@@ -14,7 +14,8 @@ const skills = [
 export function Skills() {
   return (
     <section className="py-32 bg-background relative overflow-hidden border-y-2 border-black">
-      <div className="absolute inset-0 bg-dots-red opacity-20" />
+      {/* Background Dots - More Visible */}
+      <div className="absolute inset-0 bg-dots-red opacity-40" />
       
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center relative z-10">
         <div className="space-y-10">

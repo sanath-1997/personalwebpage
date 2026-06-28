@@ -20,22 +20,22 @@ export function Hero() {
 
   return (
     <section id="home" className="relative pt-48 pb-32 overflow-hidden bg-background">
-      {/* Background Layer: Excel Grid */}
-      <div className="absolute inset-0 bg-excel-grid opacity-60" />
+      {/* Background Layer: Excel Grid - High Visibility */}
+      <div className="absolute inset-0 bg-excel-grid opacity-80" />
       
-      {/* Scroll-Driven Geometric Background Elements */}
+      {/* Scroll-Driven Geometric Background Elements - More Visible */}
       <div 
-        className="geometric-shape w-96 h-96 -top-20 -right-20 rotate-12" 
+        className="geometric-shape w-96 h-96 -top-20 -right-20 rotate-12 border-primary/40" 
         style={{ transform: `translateY(${scrollPos * 0.15}px) rotate(${12 + scrollPos * 0.05}deg)` }} 
       />
       <div 
-        className="geometric-shape w-48 h-48 bottom-40 left-10 -rotate-12 border-primary/30" 
+        className="geometric-shape w-48 h-48 bottom-40 left-10 -rotate-12 border-primary/50" 
         style={{ transform: `translateY(${scrollPos * -0.1}px) rotate(${-12 + scrollPos * -0.02}deg)` }} 
       />
       
-      {/* Floating Triangle (SVG) */}
+      {/* Floating Triangle (SVG) - More Visible */}
       <div 
-        className="absolute top-1/2 left-[15%] opacity-20 pointer-events-none"
+        className="absolute top-1/2 left-[15%] opacity-40 pointer-events-none"
         style={{ transform: `translateY(${scrollPos * 0.2}px) rotate(${scrollPos * 0.1}deg)` }}
       >
         <svg width="100" height="100" viewBox="0 0 100 100" fill="none" stroke="currentColor" className="text-primary" strokeWidth="2">

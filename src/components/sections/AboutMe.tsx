@@ -18,26 +18,26 @@ export function AboutMe() {
 
   return (
     <section id="about" className="py-40 relative overflow-hidden bg-background border-y-4 border-black/5">
-      {/* Background Excel Grid Integration */}
-      <div className="absolute inset-0 bg-excel-grid opacity-40 pointer-events-none" />
+      {/* Background Excel Grid - High Visibility */}
+      <div className="absolute inset-0 bg-excel-grid opacity-60 pointer-events-none" />
 
-      {/* Animated Background Geometric Elements */}
+      {/* Animated Background Geometric Elements - More Visible */}
       <div 
-        className="geometric-shape w-64 h-64 top-1/4 left-10 rotate-45 border-primary/40"
+        className="geometric-shape w-64 h-64 top-1/4 left-10 rotate-45 border-primary/60"
         style={{ transform: `translateY(${scrollPos * 0.1}px) rotate(${45 + scrollPos * 0.03}deg)` }}
       />
       <div 
-        className="geometric-shape w-40 h-40 bottom-1/4 right-20 -rotate-12 border-black/20"
+        className="geometric-shape w-40 h-40 bottom-1/4 right-20 -rotate-12 border-black/30"
         style={{ transform: `translateY(${scrollPos * -0.05}px) rotate(${-12 + scrollPos * -0.02}deg)` }}
       />
       
-      {/* Intersecting Lines Graphics */}
+      {/* Intersecting Lines Graphics - More Visible */}
       <div 
-        className="absolute top-0 right-1/4 w-px h-full bg-primary/10" 
+        className="absolute top-0 right-1/4 w-px h-full bg-primary/20" 
         style={{ transform: `translateX(${scrollPos * 0.02}px)` }}
       />
       <div 
-        className="absolute left-0 bottom-1/3 w-full h-px bg-primary/10" 
+        className="absolute left-0 bottom-1/3 w-full h-px bg-primary/20" 
         style={{ transform: `translateY(${scrollPos * -0.02}px)` }}
       />
 
