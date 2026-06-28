@@ -16,6 +16,8 @@ import { ExternalLink } from 'lucide-react';
 export function MyWork() {
   const coffeeImg = PlaceHolderImages.find(img => img.id === 'work-coffee');
   const dataImg = PlaceHolderImages.find(img => img.id === 'work-data');
+  const crmImg = PlaceHolderImages.find(img => img.id === 'crm-loan');
+  const expenseImg = PlaceHolderImages.find(img => img.id === 'expense-manager');
   const posters = PlaceHolderImages.filter(img => img.id.startsWith('poster-'));
 
   return (
@@ -61,7 +63,7 @@ export function MyWork() {
                 <CarouselContent>
                   {posters.map((poster, index) => (
                     <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                      <div className="relative aspect-[3/4] bg-white border-2 border-black p-2 hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] transition-all">
+                      <div className="relative aspect-[3/4] bg-white border-2 border-black p-2 shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] transition-all">
                         <Image 
                           src={poster.imageUrl} 
                           alt={`Poster ${index + 1}`}
@@ -79,7 +81,7 @@ export function MyWork() {
           </div>
 
           {/* Data Extraction */}
-          <div className="space-y-8 pb-20">
+          <div className="group space-y-8">
             <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6">
               Data Extraction
             </h3>
@@ -91,6 +93,56 @@ export function MyWork() {
                 className="object-cover"
               />
             </div>
+          </div>
+
+          {/* CRM For Loan Company */}
+          <div className="group space-y-8">
+            <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6">
+              CRM For Loan Company
+            </h3>
+            <a 
+              href="https://sanath-1997.github.io/Microloan_CRM/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="block relative aspect-video bg-black border-[12px] border-white shadow-[20px_20px_0px_0px_rgba(0,0,0,1)] overflow-hidden transition-transform duration-500 hover:scale-[1.01]"
+            >
+              <Image 
+                src={crmImg?.imageUrl || ''} 
+                alt="CRM For Loan Company"
+                fill
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <div className="bg-white text-black px-8 py-4 font-black text-xs uppercase tracking-widest flex items-center gap-3">
+                  Visit_Site <ExternalLink size={16} />
+                </div>
+              </div>
+            </a>
+          </div>
+
+          {/* Hacker Themed Expense Manager */}
+          <div className="group space-y-8 pb-20">
+            <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6">
+              Custom Software, Hacker Themed Expense Manager
+            </h3>
+            <a 
+              href="https://expense-tracker-1083822013103.asia-southeast1.run.app/" 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="block relative aspect-video bg-black border-[12px] border-white shadow-[20px_20px_0px_0px_rgba(0,0,0,1)] overflow-hidden transition-transform duration-500 hover:scale-[1.01]"
+            >
+              <Image 
+                src={expenseImg?.imageUrl || ''} 
+                alt="Custom Software, Hacker Themed Expense Manager"
+                fill
+                className="object-cover"
+              />
+              <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <div className="bg-white text-black px-8 py-4 font-black text-xs uppercase tracking-widest flex items-center gap-3">
+                  Visit_Site <ExternalLink size={16} />
+                </div>
+              </div>
+            </a>
           </div>
         </div>
       </div>

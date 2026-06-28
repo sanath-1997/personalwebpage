@@ -3,51 +3,63 @@
   "placeholderImages": [
     {
       "id": "profile",
-      "description": "Main professional profile photo",
+      "description": "Main Professional Profile Photo",
       "imageUrl": "https://i.postimg.cc/nzzrfhT9/Chat-GPT-Image-Jun-28-2026-04-22-10-PM.png",
-      "imageHint": "professional designer portrait"
+      "imageHint": "Professional Designer Portrait"
     },
     {
       "id": "about",
-      "description": "Casual work-style photo",
+      "description": "Casual Work-Style Photo",
       "imageUrl": "https://i.postimg.cc/cC5RNhcz/Banner-pic-website.avif",
-      "imageHint": "creative workspace banner"
+      "imageHint": "Creative Workspace Banner"
     },
     {
       "id": "work-coffee",
-      "description": "Coffee shop website showcase",
+      "description": "Coffee Shop Website Showcase",
       "imageUrl": "https://i.postimg.cc/t4mbLNZ4/Chat-GPT-Image-Jun-28-2026-07-21-41-PM.png",
-      "imageHint": "coffee website"
+      "imageHint": "Coffee Website"
     },
     {
       "id": "poster-1",
-      "description": "High quality poster one",
+      "description": "High Quality Poster One",
       "imageUrl": "https://i.postimg.cc/tCXBF0rf/Chat-GPT-Image-Jun-28-2026-05-51-29-PM.png",
-      "imageHint": "graphic poster"
+      "imageHint": "Graphic Poster"
     },
     {
       "id": "poster-2",
-      "description": "High quality poster two",
+      "description": "High Quality Poster Two",
       "imageUrl": "https://i.postimg.cc/HkN3GrTt/Chat-GPT-Image-Jun-28-2026-05-58-21-PM.png",
-      "imageHint": "retro poster"
+      "imageHint": "Retro Poster"
     },
     {
       "id": "poster-3",
-      "description": "High quality poster three",
+      "description": "High Quality Poster Three",
       "imageUrl": "https://i.postimg.cc/zGvpPCYw/Chat-GPT-Image-Jun-28-2026-06-04-16-PM.png",
-      "imageHint": "vintage poster"
+      "imageHint": "Vintage Poster"
     },
     {
       "id": "poster-4",
-      "description": "High quality poster four",
+      "description": "High Quality Poster Four",
       "imageUrl": "https://i.postimg.cc/cLCT5RGL/Chat-GPT-Image-Jun-28-2026-06-30-33-PM.png",
-      "imageHint": "modern poster"
+      "imageHint": "Modern Poster"
     },
     {
       "id": "work-data",
-      "description": "Data extraction project",
+      "description": "Data Extraction Project",
       "imageUrl": "https://i.postimg.cc/50JnNDTh/9ead68f7-a0d6-4ae6-9f43-c1c1e6c95221.png",
-      "imageHint": "data analysis"
+      "imageHint": "Data Analysis"
+    },
+    {
+      "id": "crm-loan",
+      "description": "CRM For Loan Company",
+      "imageUrl": "https://i.postimg.cc/3J96fjWV/Chat-GPT-Image-Jun-28-2026-08-42-38-PM.png",
+      "imageHint": "CRM Interface"
+    },
+    {
+      "id": "expense-manager",
+      "description": "Hacker Themed Expense Manager",
+      "imageUrl": "https://i.postimg.cc/Y2FLx8nz/Jun-28-2026-08-50-18-PM.png",
+      "imageHint": "Software Dashboard"
     }
   ]
 }
