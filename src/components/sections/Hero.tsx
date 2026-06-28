@@ -1,8 +1,6 @@
 "use client"
 
 import React, { useEffect, useState } from 'react';
-import { Button } from '@/components/ui/button';
-import { ArrowRight, Sparkles } from 'lucide-react';
 import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 
 export function Hero() {
@@ -23,7 +21,6 @@ export function Hero() {
       <div className="absolute inset-0 bg-excel-grid opacity-80 z-0" />
       
       {/* 3D Background Elements - 30% Opacity */}
-      {/* 3D Isometric Cube (Red) */}
       <div 
         className="geometric-shape top-20 right-10 z-0" 
         style={{ transform: `translateY(${scrollPos * 0.4}px) rotateX(${scrollPos * 0.1}deg) rotateY(${scrollPos * 0.05}deg)`, opacity: 0.3 }} 
@@ -34,7 +31,6 @@ export function Hero() {
         </svg>
       </div>
 
-      {/* 3D Wireframe Pyramid (Green) */}
       <div 
         className="geometric-shape top-[40%] -left-10 z-0" 
         style={{ transform: `translateY(${scrollPos * 0.3}px) rotateZ(${scrollPos * 0.03}deg)`, opacity: 0.3 }} 
@@ -45,7 +41,6 @@ export function Hero() {
         </svg>
       </div>
 
-      {/* 3D Sphere (Blue) */}
       <div 
         className="geometric-shape top-[70%] right-[15%] z-0" 
         style={{ transform: `translateY(${scrollPos * 0.5}px)`, opacity: 0.3 }} 
@@ -65,17 +60,12 @@ export function Hero() {
 
       <div className="max-w-7xl mx-auto px-6 relative z-10 flex flex-col items-center text-center">
         <div className="space-y-8 mb-16 max-w-5xl">
-          <div className="inline-flex items-center space-x-3 px-5 py-2.5 bg-primary/10 border border-primary/20 rounded-full text-primary text-[10px] font-black uppercase tracking-[0.3em] animate-in fade-in slide-in-from-top-4 duration-700">
-            <Sparkles className="w-3 h-3" />
-            <span>Architecting Digital Dominance</span>
-          </div>
-          
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100 px-4">
             Hi, I Am <span className="text-primary font-bold">Sanath K S</span>, I Craft <span className="text-hollow">Design</span> ❤️
           </h1>
         </div>
 
-        {/* IMAGE AREA */}
+        {/* IMAGE AREA - Strictly Static */}
         <div className="relative w-full max-w-2xl mb-12">
           <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,1)] border-[12px] border-white overflow-hidden">
             <img 
@@ -84,9 +74,6 @@ export function Hero() {
               className="max-w-full h-auto object-contain block"
             />
           </div>
-          
-          <div className="absolute -bottom-6 -left-6 w-24 h-24 border-l-4 border-b-4 border-primary z-20" />
-          <div className="absolute -top-6 -right-6 w-24 h-24 border-t-4 border-r-4 border-black z-20" />
         </div>
 
         {/* ABOUT ME HEADING BELOW IMAGE */}
@@ -100,28 +87,6 @@ export function Hero() {
           <p className="text-xl md:text-2xl text-black font-bold leading-relaxed tracking-tight border-l-8 border-primary pl-8 text-left">
             I Enjoy Building Modern Websites, Designing High-Quality Posters, And Creating Simple Technical Solutions Like Data Extraction, Mini CRM Systems, And Custom Business Tools.
           </p>
-        </div>
-
-        <div className="flex flex-col sm:flex-row gap-6 justify-center animate-in fade-in slide-in-from-bottom-10 duration-1000 delay-500">
-          <Button 
-            asChild
-            size="lg"
-            className="rounded-none bg-primary hover:bg-black text-white h-16 px-10 transition-all duration-500 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1"
-          >
-            <a href="#portfolio" className="flex items-center gap-3 font-black uppercase tracking-[0.2em] text-sm">
-              View Deployments <ArrowRight className="w-4 h-4" />
-            </a>
-          </Button>
-          <Button 
-            asChild
-            variant="outline"
-            size="lg"
-            className="rounded-none border-4 border-black hover:bg-black hover:text-white h-16 px-10 transition-all duration-500 font-black uppercase tracking-[0.2em] text-sm"
-          >
-            <a href="#contact">
-              System Init
-            </a>
-          </Button>
         </div>
       </div>
     </section>
