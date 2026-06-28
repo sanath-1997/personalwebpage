@@ -5,6 +5,10 @@ import React, { useState, useEffect } from 'react';
 import { Navigation } from '@/components/Navigation';
 import { Hero } from '@/components/sections/Hero';
 import { MyWork } from '@/components/sections/MyWork';
+import { ToolsIUse } from '@/components/sections/ToolsIUse';
+import { Journey } from '@/components/sections/Journey';
+import { WhyWorkWithMe } from '@/components/sections/WhyWorkWithMe';
+import { Contact } from '@/components/sections/Contact';
 import { Toaster } from '@/components/ui/toaster';
 
 export default function Home() {
@@ -57,12 +61,27 @@ export default function Home() {
              <path d="M10 10 Q 40 25, 10 40 T 10 70 T 10 100" fill="none" stroke="#22c55e" strokeWidth="4" />
           </svg>
         </div>
+
+        {/* Extra Bottom Shapes for dynamic feel on long page */}
+        <div 
+          className="absolute top-[120%] right-[15%] transition-transform duration-75 ease-out opacity-30"
+          style={{ transform: `translateY(${scrollPos * 0.5}px) rotateY(${scrollPos * 0.1}deg)` }}
+        >
+          <svg width="200" height="200" viewBox="0 0 100 100">
+             <rect x="25" y="25" width="50" height="50" stroke="#3b82f6" strokeWidth="4" fill="none" />
+             <circle cx="50" cy="50" r="30" stroke="#ef4444" strokeWidth="4" fill="none" />
+          </svg>
+        </div>
       </div>
 
       <div className="relative z-10">
         <Navigation />
         <Hero />
         <MyWork />
+        <ToolsIUse />
+        <Journey />
+        <WhyWorkWithMe />
+        <Contact />
         <Toaster />
       </div>
     </main>

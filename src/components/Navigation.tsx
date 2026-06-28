@@ -9,6 +9,10 @@ import { Button } from '@/components/ui/button';
 const navLinks = [
   { name: 'Home', href: '#home' },
   { name: 'My Work', href: '#work' },
+  { name: 'Tools I Use', href: '#tools' },
+  { name: 'My Timeline', href: '#timeline' },
+  { name: 'Why Work With Me?', href: '#why-me' },
+  { name: 'Contact Me', href: '#contact' },
 ];
 
 export function Navigation() {
@@ -33,31 +37,31 @@ export function Navigation() {
       )}>
         <a href="#home" className="text-2xl font-headline font-bold text-primary tracking-tighter flex items-center gap-2">
           <Sparkles className="w-6 h-6 animate-pulse" />
-          <span className="text-black uppercase">SANATH<span className="text-primary">_</span>KS</span>
+          <span className="text-black uppercase">Sanath<span className="text-primary">_</span>Ks</span>
         </a>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex items-center space-x-10">
+        <div className="hidden lg:flex items-center space-x-6">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-xs font-bold uppercase tracking-widest text-black/70 hover:text-primary transition-colors"
+              className="text-[10px] font-black uppercase tracking-widest text-black/70 hover:text-primary transition-colors"
             >
               {link.name}
             </a>
           ))}
           <Button 
             asChild
-            className="rounded-full bg-black text-white hover:bg-primary font-bold text-xs uppercase tracking-widest transition-all px-8 h-10"
+            className="rounded-full bg-black text-white hover:bg-primary font-bold text-[10px] uppercase tracking-widest transition-all px-6 h-9"
           >
-            <a href="mailto:sanathselvakumaran@gmail.com">Contact Me</a>
+            <a href="mailto:sanathselvakumaran@gmail.com">Hire Me</a>
           </Button>
         </div>
 
         {/* Mobile Toggle */}
         <button 
-          className="md:hidden text-black p-2"
+          className="lg:hidden text-black p-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
           {mobileMenuOpen ? <X /> : <Menu />}
@@ -66,12 +70,12 @@ export function Navigation() {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-6 right-6 mt-4 bg-white/95 backdrop-blur-md rounded-[2rem] p-8 flex flex-col space-y-6 shadow-2xl animate-in fade-in slide-in-from-top-4 border border-black/10">
+        <div className="lg:hidden absolute top-full left-6 right-6 mt-4 bg-white/95 backdrop-blur-md rounded-[2rem] p-8 flex flex-col space-y-6 shadow-2xl animate-in fade-in slide-in-from-top-4 border border-black/10">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-bold uppercase tracking-widest text-black hover:text-primary transition-colors"
+              className="text-xs font-bold uppercase tracking-widest text-black hover:text-primary transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
               {link.name}
