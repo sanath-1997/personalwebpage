@@ -1,3 +1,4 @@
+
 "use client"
 
 import React from 'react';
@@ -15,7 +16,7 @@ export function AboutMe() {
       
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center relative z-10">
         <div className="relative">
-          <div className="relative z-10 border border-black aspect-[4/3] bg-white grayscale">
+          <div className="relative z-10 border border-black aspect-[4/3] bg-white">
             <Image 
               src={aboutImg?.imageUrl || ''} 
               alt="Sanath K S Working"

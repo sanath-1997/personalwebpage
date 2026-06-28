@@ -57,7 +57,7 @@ export function Hero() {
             {/* 
               STRICTLY STATIC: No hover transitions or scaling 
             */}
-            <div className="relative z-10 w-full h-full border border-black bg-white overflow-hidden grayscale">
+            <div className="relative z-10 w-full h-full border border-black bg-white overflow-hidden">
               <Image 
                 src={profileImg?.imageUrl || ''} 
                 alt="Sanath K S Profile"
