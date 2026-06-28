@@ -51,7 +51,7 @@ export function Hero() {
             <span>Architecting Digital Dominance</span>
           </div>
           
-          <h1 className="text-5xl md:text-8xl font-headline font-bold leading-[1.1] text-black tracking-tighter uppercase animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100">
+          <h1 className="text-5xl md:text-8xl font-headline font-bold leading-[1.1] text-black tracking-tighter animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100">
             Hi, I am <span className="text-primary italic">Sanath K S</span>,<br />
             I craft <span className="text-transparent" style={{ WebkitTextStroke: '2px #ef4444' }}>design ❤️</span>
           </h1>
@@ -83,7 +83,7 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="relative w-full max-w-4xl animate-in fade-in slide-in-from-bottom-12 duration-1000 delay-500">
+        <div className="relative w-full max-w-4xl">
           {/* Background elements that animate */}
           <div className="absolute inset-0 bg-primary/5 rounded-full blur-[120px] animate-pulse" />
           
@@ -93,7 +93,7 @@ export function Hero() {
           {/* THE MAIN PROFILE IMAGE - STRICTLY STATIC */}
           <div className="relative z-10 w-full aspect-[16/9] border-[12px] border-white bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,0.1)] overflow-hidden">
             <Image 
-              src={profileImg?.imageUrl || ''} 
+              src={profileImg?.imageUrl || 'https://i.postimg.cc/nzzrfhT9/Chat-GPT-Image-Jun-28-2026-04-22-10-PM.png'} 
               alt="Sanath K S Profile"
               fill
               className="object-cover"

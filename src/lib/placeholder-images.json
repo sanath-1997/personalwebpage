@@ -3,7 +3,7 @@
     {
       "id": "profile",
       "description": "Main professional profile photo",
-      "imageUrl": "https://i.postimg.cc/T1HVX09x/New-Profile-Pic.png",
+      "imageUrl": "https://i.postimg.cc/nzzrfhT9/Chat-GPT-Image-Jun-28-2026-04-22-10-PM.png",
       "imageHint": "professional man portrait"
     },
     {
@@ -15,38 +15,26 @@
     {
       "id": "portfolio-1",
       "description": "Football poster design",
-      "imageUrl": "https://picsum.photos/seed/port1/600/800",
-      "imageHint": "football poster"
+      "imageUrl": "https://i.postimg.cc/ht7tssQh/Landinge-Page.png",
+      "imageHint": "website design"
     },
     {
       "id": "portfolio-2",
       "description": "YouTube thumbnail design",
-      "imageUrl": "https://picsum.photos/seed/port2/600/400",
-      "imageHint": "youtube thumbnail"
+      "imageUrl": "https://i.postimg.cc/vB9QLZ4K/Fifa-Poster.png",
+      "imageHint": "retro poster"
     },
     {
       "id": "portfolio-3",
       "description": "Social media poster design",
-      "imageUrl": "https://picsum.photos/seed/port3/600/600",
-      "imageHint": "social media design"
+      "imageUrl": "https://i.postimg.cc/Z5MZGdpm/Youtube-Thumbnail.png",
+      "imageHint": "clean thumbnail"
     },
     {
       "id": "portfolio-4",
       "description": "Canva design showcase",
-      "imageUrl": "https://picsum.photos/seed/port4/600/800",
-      "imageHint": "graphic design"
-    },
-    {
-      "id": "portfolio-5",
-      "description": "Landing page screenshot",
-      "imageUrl": "https://picsum.photos/seed/port5/600/1200",
-      "imageHint": "website landing page"
-    },
-    {
-      "id": "portfolio-6",
-      "description": "Before/after edit",
-      "imageUrl": "https://picsum.photos/seed/port6/800/600",
-      "imageHint": "photo editing"
+      "imageUrl": "https://i.postimg.cc/0QgvQ1t1/Graphic-Poster.png",
+      "imageHint": "graphic poster"
     }
   ]
 }
