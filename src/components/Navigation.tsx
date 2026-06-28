@@ -7,11 +7,6 @@ import { Button } from '@/components/ui/button';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
-  { name: 'About', href: '#about' },
-  { name: 'Services', href: '#services' },
-  { name: 'Portfolio', href: '#portfolio' },
-  { name: 'Journey', href: '#journey' },
-  { name: 'Contact', href: '#contact' },
 ];
 
 export function Navigation() {
@@ -54,7 +49,7 @@ export function Navigation() {
             asChild
             className="rounded-full bg-black text-white hover:bg-primary font-bold text-xs uppercase tracking-widest transition-all px-8 h-10"
           >
-            <a href="#contact">HIRE_ME</a>
+            <a href="mailto:sanathselvakumaran@gmail.com">Contact_Me</a>
           </Button>
         </div>
 
@@ -69,7 +64,7 @@ export function Navigation() {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-6 right-6 mt-4 glass-card rounded-[2rem] p-8 flex flex-col space-y-6 shadow-2xl animate-in fade-in slide-in-from-top-4 border-black/10">
+        <div className="md:hidden absolute top-full left-6 right-6 mt-4 bg-white/95 backdrop-blur-md rounded-[2rem] p-8 flex flex-col space-y-6 shadow-2xl animate-in fade-in slide-in-from-top-4 border border-black/10">
           {navLinks.map((link) => (
             <a
               key={link.name}
@@ -84,7 +79,7 @@ export function Navigation() {
             asChild
             className="w-full rounded-full bg-primary text-white"
           >
-            <a href="#contact">HIRE_ME</a>
+            <a href="mailto:sanathselvakumaran@gmail.com">Contact_Me</a>
           </Button>
         </div>
       )}
