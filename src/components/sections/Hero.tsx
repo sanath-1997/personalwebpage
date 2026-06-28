@@ -1,3 +1,4 @@
+
 "use client"
 
 import React, { useEffect, useState } from 'react';
@@ -20,10 +21,10 @@ export function Hero() {
       {/* Background Layer: Excel Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-80 z-0" />
       
-      {/* 3D Background Elements - 30% Opacity */}
+      {/* 3D Dynamic Background Shapes - 30% Opacity */}
       <div 
         className="geometric-shape top-20 right-10 z-0" 
-        style={{ transform: `translateY(${scrollPos * 0.4}px) rotateX(${scrollPos * 0.1}deg) rotateY(${scrollPos * 0.05}deg)`, opacity: 0.3 }} 
+        style={{ transform: `translateY(${scrollPos * 0.4}px) rotateX(${scrollPos * 0.1}deg)`, opacity: 0.3 }} 
       >
         <svg width="120" height="120" viewBox="0 0 120 120" fill="none">
           <path d="M60 20 L100 40 L100 80 L60 100 L20 80 L20 40 Z" fill="#ef4444" />
@@ -60,14 +61,14 @@ export function Hero() {
 
       <div className="max-w-7xl mx-auto px-6 relative z-10 flex flex-col items-center text-center">
         <div className="space-y-8 mb-16 max-w-5xl">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter animate-in fade-in slide-in-from-bottom-6 duration-1000 delay-100 px-4">
-            Hi, I Am <span className="text-primary font-bold">Sanath K S</span>, I Craft <span className="text-hollow">Design</span> ❤️
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter">
+            Hi, I Am <span className="text-primary">Sanath K S</span>, I Craft <span className="text-hollow">Design</span> ❤️
           </h1>
         </div>
 
-        {/* IMAGE AREA - Strictly Static */}
+        {/* Static Image Area */}
         <div className="relative w-full max-w-2xl mb-12">
-          <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(239,68,68,1)] border-[12px] border-white overflow-hidden">
+          <div className="relative z-10 w-full flex justify-center bg-white shadow-[20px_20px_0px_0px_rgba(0,0,0,1)] border-[12px] border-white overflow-hidden">
             <img 
               src={profileImg?.imageUrl || 'https://i.postimg.cc/nzzrfhT9/Chat-GPT-Image-Jun-28-2026-04-22-10-PM.png'} 
               alt="Sanath K S Profile"
@@ -76,14 +77,11 @@ export function Hero() {
           </div>
         </div>
 
-        {/* ABOUT ME HEADING BELOW IMAGE */}
-        <div className="mb-8 animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-700">
-          <h2 className="text-primary font-headline font-bold text-3xl md:text-4xl tracking-tighter">
+        {/* About Me Section Below Image */}
+        <div className="w-full max-w-3xl mx-auto space-y-8">
+          <h2 className="text-primary font-headline font-bold text-4xl md:text-5xl tracking-tighter">
             About Me
           </h2>
-        </div>
-
-        <div className="max-w-3xl mx-auto mb-16 animate-in fade-in slide-in-from-bottom-8 duration-1000 delay-300">
           <p className="text-xl md:text-2xl text-black font-bold leading-relaxed tracking-tight border-l-8 border-primary pl-8 text-left">
             I Enjoy Building Modern Websites, Designing High-Quality Posters, And Creating Simple Technical Solutions Like Data Extraction, Mini CRM Systems, And Custom Business Tools.
           </p>

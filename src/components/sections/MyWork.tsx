@@ -28,14 +28,14 @@ export function MyWork() {
         <div className="space-y-32">
           {/* Coffee Shop Website */}
           <div className="group space-y-8">
-            <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
+            <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6">
               Coffee Shop Website
             </h3>
             <a 
               href="https://blue-tybi-98.tiiny.site/" 
               target="_blank" 
               rel="noopener noreferrer"
-              className="block relative aspect-video bg-black border-[12px] border-white shadow-[20px_20px_0px_0px_rgba(0,0,0,1)] overflow-hidden transition-transform duration-500 hover:scale-[1.02]"
+              className="block relative aspect-video bg-black border-[12px] border-white shadow-[20px_20px_0px_0px_rgba(0,0,0,1)] overflow-hidden transition-transform duration-500 hover:scale-[1.01]"
             >
               <Image 
                 src={coffeeImg?.imageUrl || ''} 
@@ -43,8 +43,8 @@ export function MyWork() {
                 fill
                 className="object-cover"
               />
-              <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                <div className="bg-black text-white px-8 py-4 font-black text-xs uppercase tracking-widest flex items-center gap-3">
+              <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                <div className="bg-white text-black px-8 py-4 font-black text-xs uppercase tracking-widest flex items-center gap-3">
                   Visit_Site <ExternalLink size={16} />
                 </div>
               </div>
@@ -53,7 +53,7 @@ export function MyWork() {
 
           {/* High Quality Posters Carousel */}
           <div className="space-y-8">
-            <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
+            <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6">
               High Quality Posters
             </h3>
             <div className="relative px-12">
@@ -61,7 +61,7 @@ export function MyWork() {
                 <CarouselContent>
                   {posters.map((poster, index) => (
                     <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                      <div className="relative aspect-[3/4] bg-white border-2 border-black p-2 hover:shadow-[10px_10px_0px_0px_rgba(239,68,68,1)] transition-all">
+                      <div className="relative aspect-[3/4] bg-white border-2 border-black p-2 hover:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] transition-all">
                         <Image 
                           src={poster.imageUrl} 
                           alt={`Poster ${index + 1}`}
@@ -80,7 +80,7 @@ export function MyWork() {
 
           {/* Data Extraction */}
           <div className="space-y-8 pb-20">
-            <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
+            <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6">
               Data Extraction
             </h3>
             <div className="relative aspect-video bg-black border-[12px] border-white shadow-[20px_20px_0px_0px_rgba(0,0,0,1)] overflow-hidden">
