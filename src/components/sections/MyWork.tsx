@@ -21,8 +21,8 @@ export function MyWork() {
   const posters = PlaceHolderImages.filter(img => img.id.startsWith('poster-'));
 
   return (
-    <section id="work" className="py-32 bg-white/50 relative z-10 border-t-4 border-black">
-      <div className="max-w-7xl mx-auto px-6">
+    <section id="work" className="py-32 bg-white/50 relative z-10 border-t-4 border-black flex flex-col items-center">
+      <div className="max-w-7xl w-full px-6">
         <h2 className="text-5xl md:text-7xl font-headline font-bold text-black tracking-tighter uppercase mb-24 text-center">
           My <span className="text-primary italic">Work</span>.
         </h2>
@@ -57,16 +57,16 @@ export function MyWork() {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24 w-full max-w-6xl">
             
             {/* Project 2: High Quality Posters (Carousel) */}
-            <div className="space-y-6 flex flex-col">
+            <div className="space-y-6 flex flex-col h-full">
               <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
                 High Quality Posters
               </h3>
-              <div className="relative flex-1 bg-white border-2 border-black p-4 shadow-[10px_10px_0px_0px_rgba(0,0,0,1)]">
+              <div className="relative flex-1 bg-white border-2 border-black p-4 shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] aspect-video">
                 <Carousel className="w-full h-full">
-                  <CarouselContent>
+                  <CarouselContent className="h-full">
                     {posters.map((poster, index) => (
-                      <CarouselItem key={index}>
-                        <div className="relative aspect-video overflow-hidden">
+                      <CarouselItem key={index} className="h-full">
+                        <div className="relative w-full h-full overflow-hidden">
                           <Image 
                             src={poster.imageUrl} 
                             alt={`Poster ${index + 1}`}
@@ -84,7 +84,7 @@ export function MyWork() {
             </div>
 
             {/* Project 3: Data Extraction */}
-            <div className="space-y-6 flex flex-col">
+            <div className="space-y-6 flex flex-col h-full">
               <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
                 Data Extraction
               </h3>
@@ -99,7 +99,7 @@ export function MyWork() {
             </div>
 
             {/* Project 4: CRM For Loan Company */}
-            <div className="group space-y-6 flex flex-col">
+            <div className="group space-y-6 flex flex-col h-full">
               <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
                 CRM For Loan Company
               </h3>
@@ -124,7 +124,7 @@ export function MyWork() {
             </div>
 
             {/* Project 5: Hacker Themed Expense Manager */}
-            <div className="group space-y-6 flex flex-col">
+            <div className="group space-y-6 flex flex-col h-full">
               <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
                 Custom Software, Hacker Themed Expense Manager
               </h3>

@@ -8,8 +8,8 @@ export function Hero() {
   const profileImg = PlaceHolderImages.find(img => img.id === 'profile');
 
   return (
-    <section id="home" className="relative pt-48 pb-32 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 relative z-10 flex flex-col items-center text-center">
+    <section id="home" className="relative pt-48 pb-32 overflow-hidden flex flex-col items-center">
+      <div className="max-w-7xl w-full px-6 relative z-10 flex flex-col items-center text-center">
         <div className="space-y-8 mb-16 max-w-5xl">
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter uppercase">
             Hi, I Am <span className="text-primary">Sanath K S</span>, I Craft <span className="text-hollow">Design</span> ❤️

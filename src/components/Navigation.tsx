@@ -25,10 +25,10 @@ export function Navigation() {
 
   return (
     <nav className={cn(
-      "fixed top-4 left-0 right-0 z-50 transition-all duration-300 px-6",
+      "fixed top-4 left-0 right-0 z-50 transition-all duration-300 px-6 flex justify-center",
     )}>
       <div className={cn(
-        "max-w-7xl mx-auto flex items-center justify-between px-8 py-4 rounded-full transition-all duration-300",
+        "w-full max-w-7xl flex items-center justify-between px-8 py-4 rounded-full transition-all duration-300",
         isScrolled ? "bg-white/90 backdrop-blur-lg shadow-xl border border-black/5" : "bg-transparent"
       )}>
         <a href="#home" className="text-2xl font-headline font-bold text-primary tracking-tighter flex items-center gap-2">
