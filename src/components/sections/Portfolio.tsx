@@ -6,58 +6,61 @@ import { PlaceHolderImages } from '@/app/lib/placeholder-images';
 const projects = [
   {
     id: 'portfolio-1',
-    title: 'A Clean minimalist Landing Page',
-    desc: 'A landing page that gives a high quality feel'
+    title: 'Minimalist Web Deployment',
+    desc: 'High-conversion architectural layout.'
   },
   {
     id: 'portfolio-2',
-    title: 'Retro style Graphic Poster',
-    desc: 'I have thing for Retro Style Posters'
+    title: 'Retro Industrial Poster',
+    desc: 'Aesthetic study in technical retro-futurism.'
   },
   {
     id: 'portfolio-3',
-    title: 'A Clean Thumbnail',
-    desc: 'Minimal detail for maximum click-through'
+    title: 'Engineered Thumbnail',
+    desc: 'High-engagement data-driven visual asset.'
   },
   {
     id: 'portfolio-4',
-    title: 'Retro Graphic Poster',
-    desc: 'Another Retro looking feel good poster'
+    title: 'Graphic Poster // Series 02',
+    desc: 'Precision layout with Swiss influence.'
   }
 ];
 
 export function Portfolio() {
   return (
-    <section id="portfolio" className="py-24 bg-white">
+    <section id="portfolio" className="py-24 bg-white border-t border-black">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
-          <div className="space-y-4">
-            <h2 className="text-4xl md:text-5xl font-headline font-bold text-primary">Selected <span className="text-black">Portfolio</span>.</h2>
-            <p className="text-black text-lg max-w-xl">
-              A curated collection of my best work across design disciplines.
-            </p>
-          </div>
+        <div className="mb-20 space-y-4">
+          <div className="text-primary font-bold text-xs uppercase tracking-[0.3em]">03 // OUTPUT_LOG</div>
+          <h2 className="text-4xl md:text-6xl font-headline font-bold text-black tracking-tighter">
+            SELECTED <span className="text-primary italic underline decoration-1">PORTFOLIO</span>.
+          </h2>
         </div>
 
-        <div className="columns-1 md:columns-2 gap-8 max-w-5xl mx-auto space-y-8">
-          {projects.map((p) => {
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 max-w-6xl mx-auto">
+          {projects.map((p, idx) => {
             const img = PlaceHolderImages.find(i => i.id === p.id);
             return (
               <div 
                 key={p.id} 
-                className="break-inside-avoid group relative rounded-md overflow-hidden bg-secondary/20 border border-border mb-8 shadow-sm hover:border-primary transition-colors"
+                className="group border border-black bg-white p-4 relative"
               >
-                <div className="relative overflow-hidden p-2">
+                {/* ID Tag */}
+                <div className="absolute top-0 right-0 bg-black text-white px-3 py-1 text-[8px] font-bold tracking-widest uppercase">
+                  PROJECT_REF_{idx + 1}
+                </div>
+                
+                <div className="relative aspect-video overflow-hidden border border-black/10 grayscale hover:grayscale-0 transition-all duration-500">
                   <img 
                     src={img?.imageUrl || ''} 
                     alt={p.title}
-                    className="w-full h-auto rounded-sm object-contain bg-white"
+                    className="w-full h-full object-cover scale-100 group-hover:scale-105 transition-transform duration-700"
                   />
-                  
-                  <div className="p-6 bg-white border-t border-border">
-                    <h3 className="text-lg font-headline font-bold text-black group-hover:text-primary transition-colors mb-1">{p.title}</h3>
-                    <p className="text-xs text-black/60 font-medium uppercase tracking-wider">{p.desc}</p>
-                  </div>
+                </div>
+                
+                <div className="mt-6 space-y-2 border-t border-black/5 pt-4">
+                  <h3 className="text-lg font-headline font-bold text-black group-hover:text-primary transition-colors tracking-tighter">{p.title}</h3>
+                  <p className="text-[10px] text-black/50 font-bold uppercase tracking-[0.2em]">{p.desc}</p>
                 </div>
               </div>
             );

@@ -12,7 +12,7 @@
     --popover-foreground: 0 0% 0%;
     --primary: 0 100% 50%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 0 0% 96%;
+    --secondary: 0 0% 98%;
     --secondary-foreground: 0 0% 0%;
     --muted: 0 0% 96%;
     --muted-foreground: 0 0% 45%;
@@ -20,10 +20,10 @@
     --accent-foreground: 0 0% 100%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
-    --border: 0 0% 89%;
+    --border: 0 0% 0%;
     --input: 0 0% 89%;
     --ring: 0 100% 50%;
-    --radius: 0.5rem;
+    --radius: 0rem;
   }
 }
 
@@ -35,20 +35,35 @@
     @apply bg-background text-foreground selection:bg-primary/20;
   }
   h1, h2, h3, h4, h5, h6 {
-    @apply font-headline tracking-tight text-primary;
+    @apply font-headline tracking-tighter text-primary uppercase;
   }
 }
 
+.bg-excel-grid {
+  background-image: 
+    linear-gradient(to right, rgba(0,0,0,0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0,0,0,0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.bg-dots {
+  background-image: radial-gradient(rgba(0,0,0,0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.geometric-wireframe {
+  position: absolute;
+  pointer-events: none;
+  opacity: 0.15;
+  border: 1px solid currentColor;
+}
+
 .glass-card {
-  @apply bg-white border border-black/5 shadow-sm hover:shadow-md transition-all duration-300;
+  @apply bg-white border border-black shadow-none transition-all duration-200;
 }
 
-.glow-primary {
-  box-shadow: 0 4px 14px 0 rgba(255, 0, 0, 0.2);
-}
-
-.glow-accent {
-  box-shadow: 0 4px 14px 0 rgba(0, 0, 0, 0.1);
+.btn-sharp {
+  @apply rounded-none border border-black px-8 py-3 font-bold uppercase tracking-widest text-sm transition-all;
 }
 
 @keyframes fade-up {

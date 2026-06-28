@@ -7,66 +7,49 @@ import {
   Youtube, 
   Share2, 
   Video, 
-  Image as ImageIcon
+  Image as ImageIcon,
+  ChevronRight
 } from 'lucide-react';
 
 const services = [
-  {
-    title: 'Personal Webpage',
-    desc: 'Modern, responsive webpage tailored to your unique identity.',
-    icon: Globe,
-  },
-  {
-    title: 'Canva Posters',
-    desc: 'Professional posters for events, businesses, and more.',
-    icon: Palette,
-  },
-  {
-    title: 'YouTube Thumbnails',
-    desc: 'High-CTR thumbnails that grab attention and boost views.',
-    icon: Youtube,
-  },
-  {
-    title: 'Social Media Designs',
-    desc: 'Consistent and engaging graphics for your social platforms.',
-    icon: Share2,
-  },
-  {
-    title: 'Video Editing',
-    desc: 'Clean edits for Reels, Shorts, and professional presentations.',
-    icon: Video,
-  },
-  {
-    title: 'Brand Identity',
-    desc: 'Crafting unique visual identities that make your brand memorable.',
-    icon: ImageIcon,
-  }
+  { id: '01', title: 'Web Architecture', desc: 'Technical, responsive layouts optimized for performance.', icon: Globe },
+  { id: '02', title: 'Visual Systems', desc: 'Precision-crafted posters and branding assets.', icon: Palette },
+  { id: '03', title: 'CTR Optimization', desc: 'High-conversion thumbnails engineered for engagement.', icon: Youtube },
+  { id: '04', title: 'Social Strategy', desc: 'Consistent visual language across digital platforms.', icon: Share2 },
+  { id: '05', title: 'Motion Graphics', desc: 'Clean, industrial-grade video editing for modern media.', icon: Video },
+  { id: '06', title: 'Brand Identity', desc: 'Technical identity systems for scalable growth.', icon: ImageIcon }
 ];
 
 export function Services() {
   return (
-    <section id="services" className="py-24 bg-white">
+    <section id="services" className="py-24 relative">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <h2 className="text-4xl md:text-5xl font-headline font-bold text-primary">Premium <span className="text-black">Services</span>.</h2>
-          <p className="text-black text-lg">
-            I offer a wide range of creative solutions designed to elevate your brand.
-          </p>
+        <div className="mb-20 space-y-4">
+          <div className="text-primary font-bold text-xs uppercase tracking-[0.3em]">02 // CORE_CAPABILITIES</div>
+          <h2 className="text-4xl md:text-6xl font-headline font-bold text-black tracking-tighter">
+            TECHNICAL <span className="text-primary underline decoration-2 underline-offset-8">SERVICES</span>.
+          </h2>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-black">
           {services.map((s, idx) => (
             <div 
               key={idx} 
-              className="p-8 rounded-md bg-white border border-border hover:border-primary group transition-all duration-300 shadow-sm"
+              className="p-10 border-r border-b border-black group hover:bg-black transition-all duration-300 relative"
             >
-              <div className="w-12 h-12 rounded-md bg-primary/5 flex items-center justify-center mb-6 group-hover:bg-primary transition-colors">
-                <s.icon className="w-6 h-6 text-primary group-hover:text-white" />
+              <div className="absolute top-4 right-4 text-[10px] font-bold text-black/20 group-hover:text-white/20 uppercase tracking-widest">
+                ID_{s.id}
               </div>
-              <h3 className="text-xl font-headline font-bold mb-3 text-black group-hover:text-primary transition-colors">{s.title}</h3>
-              <p className="text-black/70 text-sm leading-relaxed">
+              <div className="w-12 h-12 border border-black flex items-center justify-center mb-8 group-hover:border-primary group-hover:bg-primary transition-colors">
+                <s.icon className="w-5 h-5 text-black group-hover:text-white" />
+              </div>
+              <h3 className="text-xl font-headline font-bold mb-4 text-black group-hover:text-white transition-colors">{s.title}</h3>
+              <p className="text-black/60 group-hover:text-white/60 text-[11px] uppercase font-bold leading-relaxed tracking-wider mb-6">
                 {s.desc}
               </p>
+              <div className="flex items-center text-primary text-[10px] font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity">
+                INITIATE_TASK <ChevronRight className="w-3 h-3 ml-1" />
+              </div>
             </div>
           ))}
         </div>

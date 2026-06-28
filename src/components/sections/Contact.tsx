@@ -8,54 +8,60 @@ import {
   ArrowUpRight,
   MessageCircle
 } from 'lucide-react';
+import { cn } from '@/lib/utils';
 
 export function Contact() {
   return (
-    <section id="contact" className="py-24 bg-white relative">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-4">
-          <h2 className="text-4xl md:text-5xl font-headline font-bold text-primary">Let's <span className="text-black">Connect</span>.</h2>
-          <p className="text-black text-lg">
-            Ready to take your project to the next level? Reach out through any platform.
-          </p>
+    <section id="contact" className="py-24 bg-white border-t-2 border-black relative overflow-hidden">
+      {/* Grid Pattern Background */}
+      <div className="absolute inset-0 bg-excel-grid opacity-30 pointer-events-none" />
+      
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <div className="text-center max-w-3xl mx-auto mb-20 space-y-4">
+          <div className="text-primary font-bold text-xs uppercase tracking-[0.3em]">05 // FINAL_ACCESS</div>
+          <h2 className="text-5xl md:text-8xl font-headline font-bold text-black tracking-tighter uppercase leading-[0.85]">
+            INITIATE <span className="text-primary">CONTACT</span>.
+          </h2>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border-t border-l border-black">
           {[
-            { icon: Mail, label: 'Email', value: 'sanathselvakumaran@gmail.com', href: 'mailto:sanathselvakumaran@gmail.com', color: 'bg-primary' },
-            { icon: MessageCircle, label: 'WhatsApp', value: '+91 9995 564 019', href: 'https://wa.me/919995564019', color: 'bg-black' },
-            { icon: Instagram, label: 'Instagram', value: '@pixelcreator_07', href: 'https://instagram.com/pixelcreator_07', color: 'bg-primary' },
-            { icon: MapPin, label: 'Location', value: 'Kerala, India', color: 'bg-black' },
+            { icon: Mail, label: 'EMAIL', value: 'sanathselvakumaran@gmail.com', href: 'mailto:sanathselvakumaran@gmail.com' },
+            { icon: MessageCircle, label: 'COMM_LINE', value: '+91 9995 564 019', href: 'https://wa.me/919995564019' },
+            { icon: Instagram, label: 'SOCIAL_ID', value: '@pixelcreator_07', href: 'https://instagram.com/pixelcreator_07' },
+            { icon: MapPin, label: 'HQ_LOC', value: 'KERALA, INDIA' },
           ].map((item, idx) => (
             <a 
               key={idx}
               href={item.href} 
               target={item.href?.startsWith('http') ? "_blank" : undefined}
               className={cn(
-                "flex flex-col items-center space-y-4 group p-8 rounded-md bg-white border border-border hover:border-primary transition-all text-center",
+                "p-10 border-r border-b border-black group transition-all duration-300 hover:bg-black",
                 !item.href && "pointer-events-none"
               )}
             >
-              <div className={cn("w-12 h-12 rounded-md flex items-center justify-center text-white transition-transform group-hover:scale-110", item.color)}>
-                <item.icon className="w-5 h-5" />
+              <div className="w-10 h-10 border border-black flex items-center justify-center text-black group-hover:bg-primary group-hover:border-primary group-hover:text-white mb-8 transition-colors">
+                <item.icon className="w-4 h-4" />
               </div>
-              <div>
-                <div className="text-[10px] uppercase font-bold tracking-widest text-black/40 mb-1">{item.label}</div>
-                <div className="font-bold text-sm text-black break-all">{item.value}</div>
-                {item.href && <ArrowUpRight className="w-3 h-3 mx-auto mt-2 text-primary opacity-0 group-hover:opacity-100 transition-opacity" />}
+              <div className="space-y-2">
+                <div className="text-[9px] uppercase font-bold tracking-[0.3em] text-black/40 group-hover:text-white/40">{item.label}</div>
+                <div className="font-bold text-xs text-black group-hover:text-white uppercase tracking-wider break-all leading-tight">{item.value}</div>
+                {item.href && <ArrowUpRight className="w-4 h-4 text-primary mt-4 opacity-0 group-hover:opacity-100 transition-all transform translate-y-2 group-hover:translate-y-0" />}
               </div>
             </a>
           ))}
         </div>
       </div>
       
-      <footer className="mt-24 pt-12 border-t border-border text-center pb-12">
-        <div className="max-w-7xl mx-auto px-6">
-          <p className="text-black/60 text-xs font-medium uppercase tracking-widest">&copy; {new Date().getFullYear()} Sanath K S. Crafted in Kerala.</p>
+      <footer className="mt-32 pt-12 border-t border-black text-center pb-12">
+        <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+          <div className="text-[10px] font-bold text-black uppercase tracking-[0.4em]">&copy; 2025 SANATH_KS // ALL_SYSTEMS_GO</div>
+          <div className="flex gap-8">
+            <span className="text-[8px] font-bold text-black/30 uppercase tracking-widest">BUILD_V1.0.4</span>
+            <span className="text-[8px] font-bold text-black/30 uppercase tracking-widest">PRO_PORTFOLIO_ENGINE</span>
+          </div>
         </div>
       </footer>
     </section>
   );
 }
-
-import { cn } from '@/lib/utils';

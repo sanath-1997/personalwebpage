@@ -1,4 +1,3 @@
-
 import { Navigation } from '@/components/Navigation';
 import { Hero } from '@/components/sections/Hero';
 import { AboutMe } from '@/components/sections/AboutMe';
@@ -13,16 +12,22 @@ import { Toaster } from '@/components/ui/toaster';
 
 export default function Home() {
   return (
-    <main className="relative min-h-screen">
+    <main className="relative min-h-screen bg-white bg-excel-grid">
       <Navigation />
       <Hero />
-      <AboutMe />
+      <div className="relative border-y border-black/5 bg-dots">
+        <AboutMe />
+      </div>
       <Services />
       <Portfolio />
-      <Skills />
+      <div className="border-y border-black bg-white">
+        <Skills />
+      </div>
       <Journey />
       <WhyWorkWithMe />
-      <Testimonials />
+      <div className="bg-dots py-1">
+        <Testimonials />
+      </div>
       <Contact />
       <Toaster />
     </main>

@@ -27,12 +27,12 @@ export function Navigation() {
 
   return (
     <nav className={cn(
-      "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 py-4",
-      isScrolled ? "bg-white/90 backdrop-blur-md border-b border-border py-3" : "bg-transparent"
+      "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 py-4 border-b border-transparent",
+      isScrolled ? "bg-white border-black py-3" : "bg-transparent"
     )}>
       <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <a href="#home" className="text-2xl font-headline font-bold text-primary">
-          Sanath<span className="text-black">.</span>
+        <a href="#home" className="text-2xl font-headline font-bold text-primary tracking-tighter">
+          SANATH<span className="text-black">_</span>KS
         </a>
 
         {/* Desktop Links */}
@@ -41,16 +41,16 @@ export function Navigation() {
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-medium text-black hover:text-primary transition-colors"
+              className="text-xs font-bold uppercase tracking-widest text-black hover:text-primary transition-colors"
             >
               {link.name}
             </a>
           ))}
           <a
             href="#contact"
-            className="px-6 py-2 rounded-md bg-primary text-primary-foreground font-semibold text-sm hover:bg-black transition-all"
+            className="px-6 py-2 border border-black bg-black text-white font-bold text-xs uppercase tracking-widest hover:bg-primary hover:border-primary transition-all"
           >
-            Hire Me
+            HIRE_ME
           </a>
         </div>
 
@@ -65,12 +65,12 @@ export function Navigation() {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-white border-b border-border p-6 flex flex-col space-y-4 animate-in fade-in slide-in-from-top duration-300 shadow-xl">
+        <div className="md:hidden absolute top-full left-0 right-0 bg-white border-b border-black p-6 flex flex-col space-y-4 shadow-xl">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-lg font-medium text-black hover:text-primary transition-colors"
+              className="text-sm font-bold uppercase tracking-widest text-black hover:text-primary transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
               {link.name}
