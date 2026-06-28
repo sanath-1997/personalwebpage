@@ -14,29 +14,29 @@ import { cn } from '@/lib/utils';
 const contactInfo = [
   { 
     icon: Mail, 
-    label: 'EMAIL', 
+    label: 'Email', 
     value: 'sanathselvakumaran@gmail.com', 
     href: 'mailto:sanathselvakumaran@gmail.com',
     hoverColor: 'hover:bg-red-500' 
   },
   { 
     icon: MessageCircle, 
-    label: 'CALL OR WHATSAPP', 
+    label: 'Call Or Whatsapp', 
     value: '+91 9995 564 019', 
     href: 'https://wa.me/919995564019',
     hoverColor: 'hover:bg-green-500' 
   },
   { 
     icon: Instagram, 
-    label: 'INSTAGRAM', 
+    label: 'Instagram', 
     value: '@pixelcreator_07', 
     href: 'https://instagram.com/pixelcreator_07',
     hoverColor: 'hover:bg-pink-500' 
   },
   { 
     icon: MapPin, 
-    label: 'LOCATION', 
-    value: 'PALAKKAD, KERALA, INDIA',
+    label: 'Location', 
+    value: 'Palakkad, Kerala, India',
     hoverColor: 'hover:bg-blue-500' 
   },
 ];
@@ -46,8 +46,8 @@ export function Contact() {
     <section id="contact" className="py-32 bg-white relative z-10 border-t-4 border-black">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-24 space-y-4">
-          <div className="text-primary font-black text-xs uppercase tracking-[0.4em]">Get_In_Touch</div>
-          <h2 className="text-5xl md:text-[8rem] font-headline font-bold text-black tracking-tighter uppercase leading-[0.8] mb-12">
+          <div className="text-primary font-black text-xs uppercase tracking-[0.4em]">Get In Touch</div>
+          <h2 className="text-5xl md:text-[8rem] font-headline font-bold text-black tracking-tighter leading-[0.8] mb-12">
             Contact <span className="text-primary italic">Me</span>.
           </h2>
         </div>
@@ -79,11 +79,11 @@ export function Contact() {
         <footer className="mt-40 pt-16 border-t-2 border-black/10 flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-3 text-[10px] font-black uppercase tracking-[0.4em]">
             <Sparkles className="w-4 h-4 text-primary animate-pulse" />
-            &copy; 2025 Sanath_Ks // Creative_Engine
+            &copy; 2025 Sanath Ks // Creative Engine
           </div>
           <div className="flex gap-10 text-[10px] font-black uppercase tracking-[0.3em] opacity-40">
-            <span>Premium_Core</span>
-            <span>Build_V2.6.0</span>
+            <span>Premium Core</span>
+            <span>Build V2.6.0</span>
           </div>
         </footer>
       </div>

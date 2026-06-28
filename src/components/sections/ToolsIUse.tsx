@@ -25,9 +25,9 @@ export function ToolsIUse() {
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex flex-col items-center text-center mb-20 space-y-4">
           <div className="flex items-center gap-2 text-primary font-black text-xs tracking-[0.4em] uppercase">
-            <Sparkles size={14} className="animate-pulse" /> Tech_Stack
+            <Sparkles size={14} className="animate-pulse" /> Tech Stack
           </div>
-          <h2 className="text-5xl md:text-7xl font-headline font-bold text-black tracking-tighter uppercase">
+          <h2 className="text-5xl md:text-7xl font-headline font-bold text-black tracking-tighter">
             Tools I <span className="text-primary italic">Use</span>.
           </h2>
         </div>

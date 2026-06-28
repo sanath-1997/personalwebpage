@@ -11,7 +11,7 @@ export function Hero() {
     <section id="home" className="relative pt-48 pb-32 overflow-hidden flex flex-col items-center">
       <div className="max-w-7xl w-full px-6 relative z-10 flex flex-col items-center text-center">
         <div className="space-y-8 mb-16 max-w-5xl">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter uppercase">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-headline font-bold leading-tight text-black tracking-tighter">
             Hi, I Am <span className="text-primary">Sanath K S</span>, I Craft <span className="text-hollow">Design</span> ❤️
           </h1>
         </div>
@@ -29,10 +29,10 @@ export function Hero() {
 
         {/* About Me Section Below Image */}
         <div className="w-full max-w-3xl mx-auto space-y-8">
-          <h2 className="text-primary font-headline font-bold text-4xl md:text-5xl tracking-tighter uppercase">
+          <h2 className="text-primary font-headline font-bold text-4xl md:text-5xl tracking-tighter">
             About Me
           </h2>
-          <p className="text-xl md:text-2xl text-black font-bold leading-relaxed tracking-tight border-l-8 border-primary pl-8 text-left uppercase">
+          <p className="text-xl md:text-2xl text-black font-bold leading-relaxed tracking-tight border-l-8 border-primary pl-8 text-left">
             I Enjoy Building Modern Websites, Designing High Quality Posters, And Creating Simple Technical Solutions Like Data Extraction, Mini CRM Systems, And Custom Business Tools.
           </p>
         </div>

@@ -27,14 +27,14 @@ export function MyWork() {
   return (
     <section id="work" className="py-32 bg-white/50 relative z-10 border-t-4 border-black flex flex-col items-center">
       <div className="max-w-7xl w-full px-6">
-        <h2 className="text-5xl md:text-7xl font-headline font-bold text-black tracking-tighter uppercase mb-24 text-center">
+        <h2 className="text-5xl md:text-7xl font-headline font-bold text-black tracking-tighter mb-24 text-center">
           My <span className="text-primary italic">Work</span>.
         </h2>
 
         <div className="flex flex-col gap-24 items-center">
-          {/* Featured Project: Coffee Shop Website - High Quality Image */}
+          {/* Featured Project: Coffee Shop Website */}
           <div className="w-full max-w-5xl group space-y-6">
-            <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
+            <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6">
               Coffee Shop Website
             </h3>
             <a 
@@ -52,7 +52,7 @@ export function MyWork() {
               />
               <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                 <div className="bg-white text-black px-8 py-4 font-black text-xs uppercase tracking-widest flex items-center gap-3">
-                  Visit_Site <ExternalLink size={16} />
+                  Visit Site <ExternalLink size={16} />
                 </div>
               </div>
             </a>
@@ -61,12 +61,12 @@ export function MyWork() {
           {/* Strict 2x2 Grid for Remaining Projects */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-24 w-full max-w-6xl">
             
-            {/* Project 2: High Quality Posters (Auto-swipe 2s) */}
+            {/* Project 2: High Quality Posters */}
             <div className="space-y-6 flex flex-col h-full">
-              <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
+              <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6">
                 High Quality Posters
               </h3>
-              <div className="relative flex-1 bg-white border-2 border-black p-4 shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] aspect-square md:aspect-square">
+              <div className="relative flex-1 bg-white border-2 border-black p-4 shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] aspect-square">
                 <Carousel 
                   className="w-full h-full"
                   plugins={[autoplayPlugin]}
@@ -95,7 +95,7 @@ export function MyWork() {
 
             {/* Project 3: Data Extraction */}
             <div className="space-y-6 flex flex-col h-full">
-              <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
+              <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6">
                 Data Extraction
               </h3>
               <div className="relative flex-1 aspect-video bg-black border-[8px] border-white shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] overflow-hidden">
@@ -110,7 +110,7 @@ export function MyWork() {
 
             {/* Project 4: CRM For Loan Company */}
             <div className="group space-y-6 flex flex-col h-full">
-              <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
+              <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6">
                 CRM For Loan Company
               </h3>
               <a 
@@ -127,7 +127,7 @@ export function MyWork() {
                 />
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                   <div className="bg-white text-black px-6 py-3 font-black text-[10px] uppercase tracking-widest flex items-center gap-2">
-                    Visit_Site <ExternalLink size={14} />
+                    Visit Site <ExternalLink size={14} />
                   </div>
                 </div>
               </a>
@@ -135,7 +135,7 @@ export function MyWork() {
 
             {/* Project 5: Hacker Themed Expense Manager */}
             <div className="group space-y-6 flex flex-col h-full">
-              <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6 uppercase">
+              <h3 className="text-2xl font-headline font-bold text-black border-l-8 border-primary pl-6">
                 Custom Software, Hacker Themed Expense Manager
               </h3>
               <a 
@@ -152,7 +152,7 @@ export function MyWork() {
                 />
                 <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
                   <div className="bg-white text-black px-6 py-3 font-black text-[10px] uppercase tracking-widest flex items-center gap-2">
-                    Visit_Site <ExternalLink size={14} />
+                    Visit Site <ExternalLink size={14} />
                   </div>
                 </div>
               </a>
