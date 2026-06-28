@@ -32,11 +32,11 @@ export function Navigation() {
     )}>
       <div className={cn(
         "max-w-7xl mx-auto flex items-center justify-between px-8 py-4 rounded-full transition-all duration-300",
-        isScrolled ? "bg-white/80 backdrop-blur-lg shadow-xl border border-white/20" : "bg-transparent"
+        isScrolled ? "bg-white/90 backdrop-blur-lg shadow-xl border border-black/5" : "bg-transparent"
       )}>
         <a href="#home" className="text-2xl font-headline font-bold text-primary tracking-tighter flex items-center gap-2">
           <Sparkles className="w-6 h-6 animate-pulse" />
-          <span>SANATH<span className="text-foreground">_</span>KS</span>
+          <span className="text-black">SANATH<span className="text-primary">_</span>KS</span>
         </a>
 
         {/* Desktop Links */}
@@ -45,14 +45,14 @@ export function Navigation() {
             <a
               key={link.name}
               href={link.href}
-              className="text-xs font-bold uppercase tracking-widest text-foreground/70 hover:text-primary transition-colors"
+              className="text-xs font-bold uppercase tracking-widest text-black/70 hover:text-primary transition-colors"
             >
               {link.name}
             </a>
           ))}
           <Button 
             asChild
-            className="rounded-full bg-gradient-to-r from-primary to-accent text-white font-bold text-xs uppercase tracking-widest hover:opacity-90 glow-primary transition-all px-8"
+            className="rounded-full bg-black text-white hover:bg-primary font-bold text-xs uppercase tracking-widest transition-all px-8 h-10"
           >
             <a href="#contact">HIRE_ME</a>
           </Button>
@@ -60,7 +60,7 @@ export function Navigation() {
 
         {/* Mobile Toggle */}
         <button 
-          className="md:hidden text-foreground p-2"
+          className="md:hidden text-black p-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
           {mobileMenuOpen ? <X /> : <Menu />}
@@ -69,12 +69,12 @@ export function Navigation() {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-6 right-6 mt-4 glass-card rounded-[2rem] p-8 flex flex-col space-y-6 shadow-2xl animate-in fade-in slide-in-from-top-4">
+        <div className="md:hidden absolute top-full left-6 right-6 mt-4 glass-card rounded-[2rem] p-8 flex flex-col space-y-6 shadow-2xl animate-in fade-in slide-in-from-top-4 border-black/10">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-bold uppercase tracking-widest text-foreground hover:text-primary transition-colors"
+              className="text-sm font-bold uppercase tracking-widest text-black hover:text-primary transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
               {link.name}
@@ -82,7 +82,7 @@ export function Navigation() {
           ))}
           <Button 
             asChild
-            className="w-full rounded-full bg-gradient-to-r from-primary to-accent"
+            className="w-full rounded-full bg-primary text-white"
           >
             <a href="#contact">HIRE_ME</a>
           </Button>

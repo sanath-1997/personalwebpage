@@ -13,22 +13,24 @@ import {
 import { cn } from '@/lib/utils';
 
 const services = [
-  { id: '01', title: 'Web Architecture', desc: 'Technical, responsive layouts optimized for performance.', icon: Globe, color: 'from-blue-500 to-cyan-400' },
-  { id: '02', title: 'Visual Systems', desc: 'Precision-crafted posters and branding assets.', icon: Palette, color: 'from-purple-500 to-pink-400' },
-  { id: '03', title: 'CTR Optimization', desc: 'High-conversion thumbnails engineered for engagement.', icon: Youtube, color: 'from-red-500 to-orange-400' },
-  { id: '04', title: 'Social Strategy', desc: 'Consistent visual language across digital platforms.', icon: Share2, color: 'from-indigo-500 to-blue-400' },
-  { id: '05', title: 'Motion Graphics', desc: 'Clean, industrial-grade video editing for modern media.', icon: Video, color: 'from-fuchsia-500 to-purple-400' },
-  { id: '06', title: 'Brand Identity', desc: 'Technical identity systems for scalable growth.', icon: ImageIcon, color: 'from-cyan-500 to-teal-400' }
+  { id: '01', title: 'Web Architecture', desc: 'Technical, responsive layouts optimized for performance.', icon: Globe },
+  { id: '02', title: 'Visual Systems', desc: 'Precision-crafted posters and branding assets.', icon: Palette },
+  { id: '03', title: 'CTR Optimization', desc: 'High-conversion thumbnails engineered for engagement.', icon: Youtube },
+  { id: '04', title: 'Social Strategy', desc: 'Consistent visual language across digital platforms.', icon: Share2 },
+  { id: '05', title: 'Motion Graphics', desc: 'Clean, industrial-grade video editing for modern media.', icon: Video },
+  { id: '06', title: 'Brand Identity', desc: 'Technical identity systems for scalable growth.', icon: ImageIcon }
 ];
 
 export function Services() {
   return (
-    <section id="services" className="py-24 relative bg-white">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="mb-20 space-y-4 text-center lg:text-left animate-fade-up">
-          <div className="text-primary font-bold text-xs uppercase tracking-[0.3em]">02 // CAPABILITIES</div>
-          <h2 className="text-4xl md:text-6xl font-headline font-bold text-foreground tracking-tighter">
-            PREMIUM <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent underline decoration-primary underline-offset-8">SOLUTIONS</span>.
+    <section id="services" className="py-32 relative bg-white overflow-hidden">
+      <div className="absolute inset-0 bg-dots-red opacity-30" />
+      
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <div className="mb-24 space-y-4">
+          <div className="text-primary font-black text-xs uppercase tracking-[0.4em]">02 // CAPABILITIES</div>
+          <h2 className="text-5xl md:text-8xl font-headline font-bold text-black tracking-tighter uppercase leading-[0.85]">
+            PREMIUM <span className="text-primary italic underline decoration-8 underline-offset-8">SOLUTIONS</span>.
           </h2>
         </div>
         
@@ -36,27 +38,24 @@ export function Services() {
           {services.map((s, idx) => (
             <div 
               key={idx} 
-              className="glass-card p-10 rounded-[2rem] group hover:scale-[1.02] relative overflow-hidden"
+              className="group relative bg-white border-2 border-black p-12 transition-all duration-500 hover:-translate-y-2 hover:shadow-[10px_10px_0px_0px_rgba(239,68,68,1)]"
             >
-              <div className={cn(
-                "absolute top-0 right-0 w-32 h-32 bg-gradient-to-br opacity-0 group-hover:opacity-10 transition-opacity duration-500",
-                s.color
-              )} />
-              
-              <div className={cn(
-                "w-14 h-14 rounded-2xl flex items-center justify-center mb-8 bg-gradient-to-br text-white shadow-lg transition-transform duration-300 group-hover:rotate-12",
-                s.color
-              )}>
-                <s.icon className="w-6 h-6" />
+              <div className="w-16 h-16 bg-black text-white flex items-center justify-center mb-8 transition-all duration-500 group-hover:bg-primary group-hover:rotate-6">
+                <s.icon className="w-7 h-7" />
               </div>
               
-              <h3 className="text-2xl font-headline font-bold mb-4 text-foreground group-hover:text-primary transition-colors duration-300">{s.title}</h3>
-              <p className="text-muted-foreground text-sm font-medium leading-relaxed mb-6">
+              <h3 className="text-3xl font-headline font-bold mb-4 text-black uppercase">{s.title}</h3>
+              <p className="text-black/60 text-sm font-bold uppercase tracking-wider leading-relaxed mb-8">
                 {s.desc}
               </p>
               
-              <div className="flex items-center text-primary text-xs font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-[-10px] group-hover:translate-x-0">
+              <div className="flex items-center text-primary text-[10px] font-black uppercase tracking-[0.3em] transition-all duration-300 opacity-60 group-hover:opacity-100 group-hover:translate-x-2">
                 DISCUSS PROJECT <ChevronRight className="w-4 h-4 ml-1" />
+              </div>
+
+              {/* Decorative ID */}
+              <div className="absolute top-4 right-8 text-primary/10 font-black text-4xl select-none group-hover:text-primary/20 transition-colors">
+                {s.id}
               </div>
             </div>
           ))}

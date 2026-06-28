@@ -28,39 +28,42 @@ const projects = [
 
 export function Portfolio() {
   return (
-    <section id="portfolio" className="py-24 bg-white">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="mb-20 space-y-4 text-center lg:text-left animate-fade-up">
-          <div className="text-primary font-bold text-xs uppercase tracking-[0.3em]">03 // OUTPUT</div>
-          <h2 className="text-4xl md:text-6xl font-headline font-bold text-foreground tracking-tighter">
-            SELECTED <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent italic">WORKS</span>.
+    <section id="portfolio" className="py-32 bg-white relative overflow-hidden">
+      <div className="absolute inset-0 bg-excel-grid opacity-20" />
+      
+      <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <div className="mb-24 space-y-4 text-center">
+          <div className="text-primary font-black text-xs uppercase tracking-[0.4em]">03 // OUTPUT</div>
+          <h2 className="text-5xl md:text-8xl font-headline font-bold text-black tracking-tighter uppercase leading-[0.85]">
+            SELECTED <span className="text-primary italic">WORKS</span>.
           </h2>
         </div>
 
-        <div className="columns-1 md:columns-2 gap-8 space-y-8 max-w-6xl mx-auto">
+        <div className="columns-1 md:columns-2 gap-10 space-y-10 max-w-6xl mx-auto">
           {projects.map((p, idx) => {
             const img = PlaceHolderImages.find(i => i.id === p.id);
             return (
               <div 
                 key={p.id} 
-                className="group glass-card p-4 rounded-[2rem] relative break-inside-avoid hover:-translate-y-2 hover:shadow-2xl transition-all duration-500"
+                className="group relative bg-white border-2 border-black p-4 break-inside-avoid hover:shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] transition-all duration-500"
               >
-                <div className="absolute top-6 right-6 bg-gradient-to-r from-primary to-accent text-white px-4 py-1 text-[10px] font-bold tracking-widest uppercase z-10 rounded-full shadow-lg">
+                <div className="absolute top-8 right-8 bg-primary text-white px-5 py-2 text-[10px] font-black tracking-[0.2em] uppercase z-10 shadow-lg">
                   REF_{idx + 1}
                 </div>
                 
-                <div className="relative w-full overflow-hidden rounded-[1.5rem] border border-black/5 bg-muted/5">
+                <div className="relative w-full overflow-hidden border border-black/10 bg-black/5">
                   <img 
                     src={img?.imageUrl || ''} 
                     alt={p.title}
-                    className="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-[1.02]"
+                    className="w-full h-auto object-contain transition-transform duration-700 group-hover:scale-[1.03]"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                  <div className="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </div>
                 
-                <div className="mt-6 px-2 space-y-1">
-                  <h3 className="text-xl font-headline font-bold text-foreground group-hover:text-primary transition-colors tracking-tighter duration-300">{p.title}</h3>
-                  <p className="text-xs text-muted-foreground font-bold uppercase tracking-widest">{p.desc}</p>
+                <div className="mt-8 px-2 space-y-2 pb-4">
+                  <h3 className="text-2xl font-headline font-bold text-black uppercase tracking-tighter">{p.title}</h3>
+                  <div className="w-12 h-1 bg-primary group-hover:w-full transition-all duration-500" />
+                  <p className="text-[10px] text-black/50 font-black uppercase tracking-[0.2em] pt-2">{p.desc}</p>
                 </div>
               </div>
             );
