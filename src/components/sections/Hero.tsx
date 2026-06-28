@@ -22,20 +22,20 @@ export function Hero() {
       {/* Background Layer: Excel Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-80 z-0" />
       
-      {/* Dynamic Background Shapes - Opaque & Moving Downwards - Layered at the Back */}
+      {/* Dynamic Background Shapes - 30% Opacity & Moving Downwards - Layered at the Back */}
       {/* Solid Red Square */}
       <div 
-        className="geometric-shape w-32 h-32 top-20 right-10 bg-red-600 z-0" 
+        className="geometric-shape w-32 h-32 top-20 right-10 bg-red-600/30 z-0" 
         style={{ transform: `translateY(${scrollPos * 0.4}px) rotate(${scrollPos * 0.05}deg)` }} 
       />
       {/* Solid Green Square */}
       <div 
-        className="geometric-shape w-48 h-48 top-[30%] -left-10 bg-green-600 z-0" 
+        className="geometric-shape w-48 h-48 top-[30%] -left-10 bg-green-600/30 z-0" 
         style={{ transform: `translateY(${scrollPos * 0.3}px) rotate(${scrollPos * -0.03}deg)` }} 
       />
       {/* Solid Blue Circle */}
       <div 
-        className="geometric-shape w-24 h-24 top-[60%] right-1/4 rounded-full bg-blue-600 z-0" 
+        className="geometric-shape w-24 h-24 top-[60%] right-1/4 rounded-full bg-blue-600/30 z-0" 
         style={{ transform: `translateY(${scrollPos * 0.5}px)` }} 
       />
       
@@ -44,7 +44,7 @@ export function Hero() {
         className="absolute top-40 left-[15%] pointer-events-none z-0"
         style={{ transform: `translateY(${scrollPos * 0.6}px) rotate(${scrollPos * 0.1}deg)` }}
       >
-        <svg width="100" height="100" viewBox="0 0 100 100" fill="#2563eb">
+        <svg width="100" height="100" viewBox="0 0 100 100" fill="#2563eb" fillOpacity="0.3">
           <path d="M50 10L90 90H10L50 10Z" />
         </svg>
       </div>

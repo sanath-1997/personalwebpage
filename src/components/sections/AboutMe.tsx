@@ -21,17 +21,17 @@ export function AboutMe() {
       {/* Background Excel Grid */}
       <div className="absolute inset-0 bg-excel-grid opacity-60 pointer-events-none" />
 
-      {/* Animated Background Geometric Elements - Solid Plain Colors */}
+      {/* Animated Background Geometric Elements - 30% Opacity */}
       <div 
-        className="geometric-shape w-64 h-64 top-1/4 left-10 bg-green-500 z-0"
+        className="geometric-shape w-64 h-64 top-1/4 left-10 bg-green-500/30 z-0"
         style={{ transform: `translateY(${scrollPos * 0.35}px) rotate(${scrollPos * 0.02}deg)` }}
       />
       <div 
-        className="geometric-shape w-40 h-40 bottom-1/4 right-20 bg-blue-500 z-0"
+        className="geometric-shape w-40 h-40 bottom-1/4 right-20 bg-blue-500/30 z-0"
         style={{ transform: `translateY(${scrollPos * 0.45}px) rotate(${scrollPos * -0.01}deg)` }}
       />
       <div 
-        className="geometric-shape w-20 h-20 top-1/2 right-1/3 bg-red-500 z-0"
+        className="geometric-shape w-20 h-20 top-1/2 right-1/3 bg-red-500/30 z-0"
         style={{ transform: `translateX(${scrollPos * 0.05}px) translateY(${scrollPos * 0.55}px)` }}
       />
       

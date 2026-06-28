@@ -27,13 +27,13 @@ export function Skills() {
       {/* Background Dots */}
       <div className="absolute inset-0 bg-dots-red opacity-40" />
 
-      {/* Dynamic Background Shapes - Solid Colors */}
+      {/* Dynamic Background Shapes - 30% Opacity */}
       <div 
-        className="geometric-shape w-32 h-32 top-10 right-10 bg-green-600 z-0" 
+        className="geometric-shape w-32 h-32 top-10 right-10 bg-green-600/30 z-0" 
         style={{ transform: `translateY(${scrollPos * 0.4}px)` }} 
       />
       <div 
-        className="geometric-shape w-40 h-40 bottom-10 left-[10%] bg-blue-600 z-0" 
+        className="geometric-shape w-40 h-40 bottom-10 left-[10%] bg-blue-600/30 z-0" 
         style={{ transform: `translateY(${scrollPos * 0.3}px) rotate(${scrollPos * 0.05}deg)` }} 
       />
       
