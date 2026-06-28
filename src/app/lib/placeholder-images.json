@@ -14,58 +14,40 @@
       "imageHint": "creative workspace banner"
     },
     {
-      "id": "portfolio-1",
-      "description": "A Clean minimalist Landing Page",
-      "imageUrl": "https://i.postimg.cc/ht7tssQh/Landinge-Page.png",
-      "imageHint": "website design"
+      "id": "work-coffee",
+      "description": "Coffee shop website showcase",
+      "imageUrl": "https://i.postimg.cc/t4mbLNZ4/Chat-GPT-Image-Jun-28-2026-07-21-41-PM.png",
+      "imageHint": "coffee website"
     },
     {
-      "id": "portfolio-2",
-      "description": "Retro style Graphic Poster - Fifa",
-      "imageUrl": "https://i.postimg.cc/vB9QLZ4K/Fifa-Poster.png",
-      "imageHint": "retro poster"
-    },
-    {
-      "id": "portfolio-3",
-      "description": "A Clean Thumbnail",
-      "imageUrl": "https://i.postimg.cc/Z5MZGdpm/Youtube-Thumbnail.png",
-      "imageHint": "clean thumbnail"
-    },
-    {
-      "id": "portfolio-4",
-      "description": "Retro Graphic Poster",
-      "imageUrl": "https://i.postimg.cc/0QgvQ1t1/Graphic-Poster.png",
+      "id": "poster-1",
+      "description": "High quality poster one",
+      "imageUrl": "https://i.postimg.cc/tCXBF0rf/Chat-GPT-Image-Jun-28-2026-05-51-29-PM.png",
       "imageHint": "graphic poster"
     },
     {
-      "id": "journey-2020",
-      "description": "Graduation or academic milestone",
-      "imageUrl": "https://picsum.photos/seed/grad/600/400",
-      "imageHint": "university graduation"
+      "id": "poster-2",
+      "description": "High quality poster two",
+      "imageUrl": "https://i.postimg.cc/HkN3GrTt/Chat-GPT-Image-Jun-28-2026-05-58-21-PM.png",
+      "imageHint": "retro poster"
     },
     {
-      "id": "journey-2021",
-      "description": "Starting the design journey",
-      "imageUrl": "https://picsum.photos/seed/start/600/400",
-      "imageHint": "designer workspace"
+      "id": "poster-3",
+      "description": "High quality poster three",
+      "imageUrl": "https://i.postimg.cc/zGvpPCYw/Chat-GPT-Image-Jun-28-2026-06-04-16-PM.png",
+      "imageHint": "vintage poster"
     },
     {
-      "id": "journey-2022",
-      "description": "Freelance success",
-      "imageUrl": "https://picsum.photos/seed/work/600/400",
-      "imageHint": "creative work"
+      "id": "poster-4",
+      "description": "High quality poster four",
+      "imageUrl": "https://i.postimg.cc/cLCT5RGL/Chat-GPT-Image-Jun-28-2026-06-30-33-PM.png",
+      "imageHint": "modern poster"
     },
     {
-      "id": "journey-2023",
-      "description": "Expanding skills",
-      "imageUrl": "https://picsum.photos/seed/web/600/400",
-      "imageHint": "web design"
-    },
-    {
-      "id": "journey-2024",
-      "description": "Modern workflows",
-      "imageUrl": "https://picsum.photos/seed/future/600/400",
-      "imageHint": "artificial intelligence"
+      "id": "work-data",
+      "description": "Data extraction project",
+      "imageUrl": "https://i.postimg.cc/50JnNDTh/9ead68f7-a0d6-4ae6-9f43-c1c1e6c95221.png",
+      "imageHint": "data analysis"
     }
   ]
 }

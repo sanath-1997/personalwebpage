@@ -1,3 +1,4 @@
+
 "use client"
 
 import React, { useState, useEffect } from 'react';
@@ -7,6 +8,7 @@ import { Button } from '@/components/ui/button';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
+  { name: 'My Work', href: '#work' },
 ];
 
 export function Navigation() {
@@ -31,7 +33,7 @@ export function Navigation() {
       )}>
         <a href="#home" className="text-2xl font-headline font-bold text-primary tracking-tighter flex items-center gap-2">
           <Sparkles className="w-6 h-6 animate-pulse" />
-          <span className="text-black">SANATH<span className="text-primary">_</span>KS</span>
+          <span className="text-black uppercase">SANATH<span className="text-primary">_</span>KS</span>
         </a>
 
         {/* Desktop Links */}
