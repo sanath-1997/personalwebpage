@@ -2,7 +2,8 @@
 
 import React, { useState, useEffect } from 'react';
 import { cn } from '@/lib/utils';
-import { Menu, X } from 'lucide-react';
+import { Menu, X, Sparkles } from 'lucide-react';
+import { Button } from '@/components/ui/button';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
@@ -27,36 +28,39 @@ export function Navigation() {
 
   return (
     <nav className={cn(
-      "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 py-4 border-b border-transparent",
-      isScrolled ? "bg-white border-black py-3" : "bg-transparent"
+      "fixed top-4 left-0 right-0 z-50 transition-all duration-300 px-6",
     )}>
-      <div className="max-w-7xl mx-auto flex items-center justify-between">
-        <a href="#home" className="text-2xl font-headline font-bold text-primary tracking-tighter">
-          SANATH<span className="text-black">_</span>KS
+      <div className={cn(
+        "max-w-7xl mx-auto flex items-center justify-between px-8 py-4 rounded-full transition-all duration-300",
+        isScrolled ? "bg-white/80 backdrop-blur-lg shadow-xl border border-white/20" : "bg-transparent"
+      )}>
+        <a href="#home" className="text-2xl font-headline font-bold text-primary tracking-tighter flex items-center gap-2">
+          <Sparkles className="w-6 h-6 animate-pulse" />
+          <span>SANATH<span className="text-foreground">_</span>KS</span>
         </a>
 
         {/* Desktop Links */}
-        <div className="hidden md:flex items-center space-x-8">
+        <div className="hidden md:flex items-center space-x-10">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-xs font-bold uppercase tracking-widest text-black hover:text-primary transition-colors"
+              className="text-xs font-bold uppercase tracking-widest text-foreground/70 hover:text-primary transition-colors"
             >
               {link.name}
             </a>
           ))}
-          <a
-            href="#contact"
-            className="px-6 py-2 border border-black bg-black text-white font-bold text-xs uppercase tracking-widest hover:bg-primary hover:border-primary transition-all"
+          <Button 
+            asChild
+            className="rounded-full bg-gradient-to-r from-primary to-accent text-white font-bold text-xs uppercase tracking-widest hover:opacity-90 glow-primary transition-all px-8"
           >
-            HIRE_ME
-          </a>
+            <a href="#contact">HIRE_ME</a>
+          </Button>
         </div>
 
         {/* Mobile Toggle */}
         <button 
-          className="md:hidden text-black"
+          className="md:hidden text-foreground p-2"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
           {mobileMenuOpen ? <X /> : <Menu />}
@@ -65,17 +69,23 @@ export function Navigation() {
 
       {/* Mobile Menu */}
       {mobileMenuOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-white border-b border-black p-6 flex flex-col space-y-4 shadow-xl">
+        <div className="md:hidden absolute top-full left-6 right-6 mt-4 glass-card rounded-[2rem] p-8 flex flex-col space-y-6 shadow-2xl animate-in fade-in slide-in-from-top-4">
           {navLinks.map((link) => (
             <a
               key={link.name}
               href={link.href}
-              className="text-sm font-bold uppercase tracking-widest text-black hover:text-primary transition-colors"
+              className="text-sm font-bold uppercase tracking-widest text-foreground hover:text-primary transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
               {link.name}
             </a>
           ))}
+          <Button 
+            asChild
+            className="w-full rounded-full bg-gradient-to-r from-primary to-accent"
+          >
+            <a href="#contact">HIRE_ME</a>
+          </Button>
         </div>
       )}
     </nav>

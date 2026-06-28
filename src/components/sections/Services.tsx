@@ -1,4 +1,3 @@
-
 "use client"
 
 import React from 'react';
@@ -11,46 +10,53 @@ import {
   Image as ImageIcon,
   ChevronRight
 } from 'lucide-react';
+import { cn } from '@/lib/utils';
 
 const services = [
-  { id: '01', title: 'Web Architecture', desc: 'Technical, responsive layouts optimized for performance.', icon: Globe },
-  { id: '02', title: 'Visual Systems', desc: 'Precision-crafted posters and branding assets.', icon: Palette },
-  { id: '03', title: 'CTR Optimization', desc: 'High-conversion thumbnails engineered for engagement.', icon: Youtube },
-  { id: '04', title: 'Social Strategy', desc: 'Consistent visual language across digital platforms.', icon: Share2 },
-  { id: '05', title: 'Motion Graphics', desc: 'Clean, industrial-grade video editing for modern media.', icon: Video },
-  { id: '06', title: 'Brand Identity', desc: 'Technical identity systems for scalable growth.', icon: ImageIcon }
+  { id: '01', title: 'Web Architecture', desc: 'Technical, responsive layouts optimized for performance.', icon: Globe, color: 'from-blue-500 to-cyan-400' },
+  { id: '02', title: 'Visual Systems', desc: 'Precision-crafted posters and branding assets.', icon: Palette, color: 'from-purple-500 to-pink-400' },
+  { id: '03', title: 'CTR Optimization', desc: 'High-conversion thumbnails engineered for engagement.', icon: Youtube, color: 'from-red-500 to-orange-400' },
+  { id: '04', title: 'Social Strategy', desc: 'Consistent visual language across digital platforms.', icon: Share2, color: 'from-indigo-500 to-blue-400' },
+  { id: '05', title: 'Motion Graphics', desc: 'Clean, industrial-grade video editing for modern media.', icon: Video, color: 'from-fuchsia-500 to-purple-400' },
+  { id: '06', title: 'Brand Identity', desc: 'Technical identity systems for scalable growth.', icon: ImageIcon, color: 'from-cyan-500 to-teal-400' }
 ];
 
 export function Services() {
   return (
-    <section id="services" className="py-24 relative">
+    <section id="services" className="py-24 relative bg-white">
       <div className="max-w-7xl mx-auto px-6">
-        <div className="mb-20 space-y-4 animate-fade-up">
-          <div className="text-primary font-bold text-xs uppercase tracking-[0.3em]">02 // CORE_CAPABILITIES</div>
-          <h2 className="text-4xl md:text-6xl font-headline font-bold text-black tracking-tighter">
-            TECHNICAL <span className="text-primary underline decoration-2 underline-offset-8">SERVICES</span>.
+        <div className="mb-20 space-y-4 text-center lg:text-left animate-fade-up">
+          <div className="text-primary font-bold text-xs uppercase tracking-[0.3em]">02 // CAPABILITIES</div>
+          <h2 className="text-4xl md:text-6xl font-headline font-bold text-foreground tracking-tighter">
+            PREMIUM <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent underline decoration-primary underline-offset-8">SOLUTIONS</span>.
           </h2>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 border-t border-l border-black">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {services.map((s, idx) => (
             <div 
               key={idx} 
-              className="p-10 border-r border-b border-black group hover:bg-black transition-all duration-300 relative hover:-translate-y-1 hover:shadow-2xl"
-              style={{ transitionDelay: `${idx * 50}ms` }}
+              className="glass-card p-10 rounded-[2rem] group hover:scale-[1.02] relative overflow-hidden"
             >
-              <div className="absolute top-4 right-4 text-[10px] font-bold text-black/20 group-hover:text-white/20 uppercase tracking-widest">
-                ID_{s.id}
+              <div className={cn(
+                "absolute top-0 right-0 w-32 h-32 bg-gradient-to-br opacity-0 group-hover:opacity-10 transition-opacity duration-500",
+                s.color
+              )} />
+              
+              <div className={cn(
+                "w-14 h-14 rounded-2xl flex items-center justify-center mb-8 bg-gradient-to-br text-white shadow-lg transition-transform duration-300 group-hover:rotate-12",
+                s.color
+              )}>
+                <s.icon className="w-6 h-6" />
               </div>
-              <div className="w-12 h-12 border border-black flex items-center justify-center mb-8 group-hover:border-primary group-hover:bg-primary transition-colors duration-300">
-                <s.icon className="w-5 h-5 text-black group-hover:text-white transition-colors duration-300" />
-              </div>
-              <h3 className="text-xl font-headline font-bold mb-4 text-black group-hover:text-white transition-colors duration-300">{s.title}</h3>
-              <p className="text-black/60 group-hover:text-white/60 text-[11px] uppercase font-bold leading-relaxed tracking-wider mb-6 transition-colors duration-300">
+              
+              <h3 className="text-2xl font-headline font-bold mb-4 text-foreground group-hover:text-primary transition-colors duration-300">{s.title}</h3>
+              <p className="text-muted-foreground text-sm font-medium leading-relaxed mb-6">
                 {s.desc}
               </p>
-              <div className="flex items-center text-primary text-[10px] font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-[-10px] group-hover:translate-x-0">
-                INITIATE_TASK <ChevronRight className="w-3 h-3 ml-1" />
+              
+              <div className="flex items-center text-primary text-xs font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-x-[-10px] group-hover:translate-x-0">
+                DISCUSS PROJECT <ChevronRight className="w-4 h-4 ml-1" />
               </div>
             </div>
           ))}
