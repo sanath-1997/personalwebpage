@@ -86,14 +86,18 @@ export function AboutMe() {
             </p>
           </div>
           
-          <div className="grid grid-cols-2 gap-8 pt-8">
-            <div className="p-12 bg-white border-2 border-black group hover:bg-primary transition-all duration-500 hover:-translate-y-2">
-              <div className="text-primary font-black text-6xl tracking-tighter group-hover:text-white transition-colors">50+</div>
-              <div className="text-xs text-black font-black uppercase tracking-[0.3em] mt-4 group-hover:text-white/80 transition-colors">Deployed_Proj</div>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-8">
+            <div className="p-8 bg-white border-2 border-black group hover:bg-primary transition-all duration-500 hover:-translate-y-2 flex flex-col items-center text-center">
+              <div className="text-primary font-black text-4xl md:text-5xl tracking-tighter group-hover:text-white transition-colors">50+</div>
+              <div className="text-[10px] text-black font-black uppercase tracking-[0.2em] mt-4 group-hover:text-white/80 transition-colors">Deployed Projects</div>
             </div>
-            <div className="p-12 bg-white border-2 border-black group hover:bg-black transition-all duration-500 hover:-translate-y-2">
-              <div className="text-black font-black text-6xl tracking-tighter group-hover:text-primary transition-colors">100%</div>
-              <div className="text-xs text-black font-black uppercase tracking-[0.3em] mt-4 group-hover:text-white/80 transition-colors">Success_Rate</div>
+            <div className="p-8 bg-white border-2 border-black group hover:bg-black transition-all duration-500 hover:-translate-y-2 flex flex-col items-center text-center">
+              <div className="text-black font-black text-4xl md:text-5xl tracking-tighter group-hover:text-primary transition-colors">100%</div>
+              <div className="text-[10px] text-black font-black uppercase tracking-[0.2em] mt-4 group-hover:text-white/80 transition-colors">Success Rate</div>
+            </div>
+            <div className="p-8 bg-white border-2 border-black group hover:bg-primary transition-all duration-500 hover:-translate-y-2 flex flex-col items-center text-center">
+              <div className="text-primary font-black text-4xl md:text-5xl tracking-tighter group-hover:text-white transition-colors">12</div>
+              <div className="text-[10px] text-black font-black uppercase tracking-[0.2em] mt-4 group-hover:text-white/80 transition-colors">Happy Clients</div>
             </div>
           </div>
         </div>
