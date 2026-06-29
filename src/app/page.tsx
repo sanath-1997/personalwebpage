@@ -1,10 +1,10 @@
-
 "use client"
 
 import React, { useState, useEffect } from 'react';
 import { Navigation } from '@/components/Navigation';
 import { Hero } from '@/components/sections/Hero';
 import { MyWork } from '@/components/sections/MyWork';
+import { Stats } from '@/components/sections/Stats';
 import { ToolsIUse } from '@/components/sections/ToolsIUse';
 import { Journey } from '@/components/sections/Journey';
 import { WhyWorkWithMe } from '@/components/sections/WhyWorkWithMe';
@@ -78,6 +78,7 @@ export default function Home() {
         <Navigation />
         <Hero />
         <MyWork />
+        <Stats />
         <ToolsIUse />
         <Journey />
         <WhyWorkWithMe />
