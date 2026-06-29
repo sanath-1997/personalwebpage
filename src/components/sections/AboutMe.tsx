@@ -88,7 +88,7 @@ export function AboutMe() {
           
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-8">
             <div className="p-8 bg-white border-2 border-black group hover:bg-primary transition-all duration-500 hover:-translate-y-2 flex flex-col items-center text-center">
-              <div className="text-primary font-black text-4xl md:text-5xl tracking-tighter group-hover:text-white transition-colors">50+</div>
+              <div className="text-primary font-black text-4xl md:text-5xl tracking-tighter group-hover:text-white transition-colors">20+</div>
               <div className="text-[10px] text-black font-black uppercase tracking-[0.2em] mt-4 group-hover:text-white/80 transition-colors">Deployed Projects</div>
             </div>
             <div className="p-8 bg-white border-2 border-black group hover:bg-black transition-all duration-500 hover:-translate-y-2 flex flex-col items-center text-center">

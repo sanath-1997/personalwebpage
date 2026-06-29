@@ -3,7 +3,7 @@
 import React from 'react';
 
 const stats = [
-  { label: 'Deployed Projects', value: '50+' },
+  { label: 'Deployed Projects', value: '20+' },
   { label: 'Success Rate', value: '100%' },
   { label: 'Happy Clients', value: '12+' },
 ];
