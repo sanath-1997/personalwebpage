@@ -32,8 +32,8 @@ export function MyWork() {
         </h2>
 
         <div className="flex flex-col gap-24 items-center">
-          {/* Featured Project: Coffee Shop Website */}
-          <div className="w-full max-w-5xl group space-y-6">
+          {/* Featured Project: Coffee Shop Website - Reduced Size */}
+          <div className="w-full max-w-2xl group space-y-6">
             <h3 className="text-3xl font-headline font-bold text-black border-l-8 border-primary pl-6">
               Coffee Shop Website
             </h3>

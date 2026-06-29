@@ -10,13 +10,39 @@ import {
   MessageSquare,
   Sparkles
 } from 'lucide-react';
+import { cn } from '@/lib/utils';
 
 const tools = [
-  { name: 'Canva Pro', icon: Palette, color: 'text-[#00C4CC]' },
-  { name: 'Google AI Studio', icon: BrainCircuit, color: 'text-blue-500' },
-  { name: 'Adobe Express', icon: Zap, color: 'text-red-500' },
-  { name: 'Filmora', icon: Video, color: 'text-green-500' },
-  { name: 'ChatGPT Plus', icon: MessageSquare, color: 'text-[#74AA9C]' }
+  { 
+    name: 'Canva Pro', 
+    icon: Palette, 
+    color: 'text-[#00C4CC]',
+    hoverBg: 'hover:bg-[#00C4CC]'
+  },
+  { 
+    name: 'Google AI Studio', 
+    icon: BrainCircuit, 
+    color: 'text-blue-500',
+    hoverBg: 'hover:bg-blue-500'
+  },
+  { 
+    name: 'Adobe Express', 
+    icon: Zap, 
+    color: 'text-red-500',
+    hoverBg: 'hover:bg-red-500'
+  },
+  { 
+    name: 'Filmora', 
+    icon: Video, 
+    color: 'text-green-500',
+    hoverBg: 'hover:bg-green-500'
+  },
+  { 
+    name: 'ChatGPT Plus', 
+    icon: MessageSquare, 
+    color: 'text-[#74AA9C]',
+    hoverBg: 'hover:bg-[#74AA9C]'
+  }
 ];
 
 export function ToolsIUse() {
@@ -36,10 +62,13 @@ export function ToolsIUse() {
           {tools.map((tool, idx) => (
             <div 
               key={idx} 
-              className="group p-8 border-2 border-black bg-white hover:bg-black hover:text-white transition-all duration-500 flex flex-col items-center text-center space-y-6 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1"
+              className={cn(
+                "group p-8 border-2 border-black bg-white transition-all duration-500 flex flex-col items-center text-center space-y-6 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:shadow-none hover:translate-x-1 hover:translate-y-1 hover:text-white",
+                tool.hoverBg
+              )}
             >
-              <div className={`w-16 h-16 flex items-center justify-center border border-black/10 rounded-none group-hover:border-white/20 transition-colors`}>
-                <tool.icon className={`w-10 h-10 ${tool.color} group-hover:text-white transition-colors`} />
+              <div className="w-16 h-16 flex items-center justify-center border border-black/10 rounded-none group-hover:border-white/20 transition-colors">
+                <tool.icon className={cn("w-10 h-10 transition-colors", tool.color, "group-hover:text-white")} />
               </div>
               <h3 className="text-xs font-black uppercase tracking-[0.2em]">
                 {tool.name}
