@@ -2,7 +2,7 @@
 "use client"
 
 import React from 'react';
-import { Rocket, Award, Palette, GraduationCap } from 'lucide-react';
+import { Rocket, Award, Palette, GraduationCap, BrainCircuit, Sparkles } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const milestones = [
@@ -29,6 +29,18 @@ const milestones = [
     title: 'Web Expansion',
     desc: 'Mastered Landing Page Design And Web Development Basics.',
     icon: Palette,
+  },
+  {
+    year: '2024',
+    title: 'Design Evolution',
+    desc: 'Studying More On Design And Userflow To Enhance Creative Strategy.',
+    icon: BrainCircuit,
+  },
+  {
+    year: '2025',
+    title: 'Userflow Mastery',
+    desc: 'Implementing Advanced Design Systems And Optimized Strategic Userflows.',
+    icon: Sparkles,
   }
 ];
 
